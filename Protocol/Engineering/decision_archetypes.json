@@ -1,0 +1,367 @@
+{
+  "basis": "Class G constructed examples; no site admission or selection",
+  "fluoride": {
+    "factor": 0.48667179739575644,
+    "phase_f": 78.84083117811254,
+    "other_outlets": 31.159168821887462,
+    "lower": 63.84083117811254,
+    "upper": 78.84083117811254,
+    "recovery_lower": 0.6384083117811253,
+    "recovery_upper": 0.7884083117811254,
+    "intermediate": 2.5,
+    "final": 0.8,
+    "polishing": 1.7
+  },
+  "nitrate": {
+    "d0": 0,
+    "dx": 100,
+    "delta_d": 100,
+    "purchased": 100,
+    "methane": 27.999999999999996,
+    "gross": 97.72756000000001,
+    "energy": 87.72756000000001,
+    "value": -12.272439999999989,
+    "q_star": 0.6772756000000001,
+    "f_star": 0.9004624693382296
+  },
+  "lower_duty": {
+    "d0": 0,
+    "dx": 50,
+    "delta_d": 50,
+    "purchased": 50,
+    "methane": 27.999999999999996,
+    "gross": 97.72756000000001,
+    "energy": 87.72756000000001,
+    "value": 27.72756000000001,
+    "q_star": 1.3545512000000002,
+    "f_star": 0.5730215713970552
+  },
+  "operating_screen": "unfavorable",
+  "lower_duty_screen": "favorable",
+  "cases": [
+    {
+      "name": "crystallization_plus_polishing",
+      "records": [
+        {
+          "gate": "G1",
+          "id": "G1-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G2",
+          "id": "G2-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G3",
+          "id": "G3-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G4",
+          "id": "G4-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G5",
+          "id": "G5-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G6",
+          "id": "G6-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G5",
+          "id": "mineral_credit",
+          "mandatory": false,
+          "status": "unresolved",
+          "reason": "Attribution, acceptance and displacement not independently demonstrated"
+        }
+      ],
+      "disposition": "unresolved",
+      "failed": [],
+      "unresolved": [
+        "G1-mandatory",
+        "G2-mandatory",
+        "G3-mandatory",
+        "G4-mandatory",
+        "G5-mandatory",
+        "G6-mandatory"
+      ],
+      "eligible_optional_claims": [],
+      "withheld_optional_claims": [
+        "mineral_credit"
+      ]
+    },
+    {
+      "name": "bulk_only",
+      "records": [
+        {
+          "gate": "G1",
+          "id": "G1-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G2",
+          "id": "G2-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G3",
+          "id": "G3-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G4",
+          "id": "G4-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G5",
+          "id": "G5-mandatory",
+          "mandatory": true,
+          "status": "unmet",
+          "reason": "Assumed outlet 25 mg/L exceeds illustrative criterion 8 mg/L"
+        },
+        {
+          "gate": "G6",
+          "id": "G6-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G5",
+          "id": "mineral_credit",
+          "mandatory": false,
+          "status": "unresolved",
+          "reason": "Attribution, acceptance and displacement not independently demonstrated"
+        }
+      ],
+      "disposition": "excluded",
+      "failed": [
+        "G5-mandatory"
+      ],
+      "unresolved": [
+        "G1-mandatory",
+        "G2-mandatory",
+        "G3-mandatory",
+        "G4-mandatory",
+        "G6-mandatory"
+      ],
+      "eligible_optional_claims": [],
+      "withheld_optional_claims": [
+        "mineral_credit"
+      ]
+    },
+    {
+      "name": "donor_priority",
+      "records": [
+        {
+          "gate": "G1",
+          "id": "G1-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G2",
+          "id": "G2-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G3",
+          "id": "G3-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G4",
+          "id": "G4-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G5",
+          "id": "G5-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G6",
+          "id": "G6-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        }
+      ],
+      "disposition": "unresolved",
+      "failed": [],
+      "unresolved": [
+        "G1-mandatory",
+        "G2-mandatory",
+        "G3-mandatory",
+        "G4-mandatory",
+        "G5-mandatory",
+        "G6-mandatory"
+      ],
+      "eligible_optional_claims": [],
+      "withheld_optional_claims": []
+    },
+    {
+      "name": "full_AD_diversion",
+      "records": [
+        {
+          "gate": "G1",
+          "id": "G1-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G2",
+          "id": "G2-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G3",
+          "id": "G3-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G4",
+          "id": "G4-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G5",
+          "id": "G5-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G6",
+          "id": "G6-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G5",
+          "id": "methane_credit",
+          "mandatory": false,
+          "status": "unresolved",
+          "reason": "Attribution, acceptance and displacement not independently demonstrated"
+        }
+      ],
+      "disposition": "unresolved",
+      "failed": [],
+      "unresolved": [
+        "G1-mandatory",
+        "G2-mandatory",
+        "G3-mandatory",
+        "G4-mandatory",
+        "G5-mandatory",
+        "G6-mandatory"
+      ],
+      "eligible_optional_claims": [],
+      "withheld_optional_claims": [
+        "methane_credit"
+      ]
+    },
+    {
+      "name": "PNA_alone_for_nitrate_only",
+      "records": [
+        {
+          "gate": "G1",
+          "id": "G1-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G2",
+          "id": "G2-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G3",
+          "id": "G3-mandatory",
+          "mandatory": true,
+          "status": "unmet",
+          "reason": "Ammonium/nitrite process cannot alone satisfy stated nitrate-only duty"
+        },
+        {
+          "gate": "G4",
+          "id": "G4-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G5",
+          "id": "G5-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        },
+        {
+          "gate": "G6",
+          "id": "G6-mandatory",
+          "mandatory": true,
+          "status": "unresolved",
+          "reason": "Site-specific evidence not demonstrated"
+        }
+      ],
+      "disposition": "excluded",
+      "failed": [
+        "G3-mandatory"
+      ],
+      "unresolved": [
+        "G1-mandatory",
+        "G2-mandatory",
+        "G4-mandatory",
+        "G5-mandatory",
+        "G6-mandatory"
+      ],
+      "eligible_optional_claims": [],
+      "withheld_optional_claims": []
+    }
+  ]
+}

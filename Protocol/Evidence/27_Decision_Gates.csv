@@ -1,0 +1,10 @@
+DECISION GATES,,,,,
+Figure 5 and Section 3.4.3; decision logic is not a validated predictive model.,,,,,
+,,,,,
+Gate ID,Gate,Minimum evidence,Action if unmet / unresolved,Manuscript basis,Validation status
+G1,Stream characterization,"Measured flows, loads, speciation, variability; substrate usability and inhibitors","Measure, segregate or bound; no unsupported design input",Eq. 1; Fig. 1; Table 1,Author-proposed; not empirically validated
+G2,Water-service definition,"Matched production, permit and safety duties; reuse demand, quality and optimized reference",Redefine service or reference; no unmatched comparison,Section 3.3; Table 3,Author-proposed; not empirically validated
+G3,Treatment compatibility,"Feed-specific operating envelope, treatment performance, safety and residual outlets","Condition, pilot-test or redesign; exclude confirmed hard failures",Figs. 2–3; Table 2,Author-proposed; not empirically validated
+G4,Resource allocation,"Material balance, incremental donor demand, energy and other operating costs",Revise allocation or reference; protect required treatment,Eqs. 2–4; Fig. 4,Author-proposed; not empirically validated
+G5,Output qualification and attribution,"Accepted water, bulk product composition, provenance, harvested mass and substitution",Polish or divert noncompliant water; withhold unverified optional credits,Eq. 5; Table 3,Author-proposed; not empirically validated
+G6,Equivalent-service comparison,"Life-cycle burdens, discounted costs, matched services and ranking sensitivity",Resolve trade-offs; test uncertainty; retain compliant reference,Section 3.4.2,Author-proposed; not empirically validated

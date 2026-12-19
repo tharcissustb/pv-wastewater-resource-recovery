@@ -1,0 +1,6 @@
+Bar,Value kWh,Basis
+Gross,97.72755999999998,k*f*x*M*H*eta
+AD aux.,-15,Negative AD auxiliary
+AD net,82.72755999999998,Gross plus AD auxiliary
+Ref. net,-5,Negative reference auxiliary
+Increment,87.72755999999998,AD net minus reference net

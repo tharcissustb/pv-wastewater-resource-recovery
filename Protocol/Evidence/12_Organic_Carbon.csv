@@ -1,0 +1,8 @@
+ORGANIC CARBON,,,,,,,,,,,
+"Extracted from manuscript Table 2; preliminary grouped evidence, not independent source verification.",,,,,,,,,,,
+,,,,,,,,,,,
+Row ID,Source IDs,Keys,Class,Matrix / influent,Process / scale,Conditions,Outcome,Limitation,Prior access,TeX line,Verification
+T2-17,SRC0007,LAI2017113,A,"Historical PEG-PV; COD 1,064--13,130 mg/L","Anaerobic--aerobic train; 2,000 m$^3$/d",Reported HRT 24--36 h; pH 6.5--7.2,Stable-phase COD removal $\geq$80%; prolonged instability reported,"COD treatment only; glucose supplementation, no PV methane yield",Previously extracted full text per manuscript,761,Selected checks; row not wholly certified
+T2-18,SRC0082,Zhu2015,U,Actual PV wafer wastewater,Aerobic bioaugmentation,pH 7; gas/water 28:1; reflux 50%,Mean COD removal 95%,Scale pending; no energy or VFA recovery demonstrated,Abstract/excerpt/selected table per manuscript,762,Selected checks; row not wholly certified
+T2-19,SRC0022,RamosSuarez2021,F,Non-PV organic waste,Fermentation review,Selected systems pH 5--6,VFA production depends on feed and conditions,Mechanistic comparator; no transferable PV VFA yield,Previously extracted full text per manuscript,763,Unresolved — original claim review
+T2-20,SRC0085,OchoaHerrera2009Fluoride,E,Non-PV microbial inocula,Fluoride toxicity assays,Short-term batch tests,IC$_{50}$ 18--43 mg F/L for selected anaerobic groups,"Compatibility warning, not a PV design threshold",Abstract/excerpt/selected table per manuscript,764,Selected checks; row not wholly certified

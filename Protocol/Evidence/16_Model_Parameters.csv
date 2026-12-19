@@ -1,0 +1,15 @@
+MODEL PARAMETERS,,,,,,
+Baseline carbon model inputs from manuscript; full parameter register to be completed in Phase 3.,,,,,,
+,,,,,,
+Parameter ID,Symbol,Value,Unit,Provenance,Locator,Status
+PAR001,M,100,kg COD,Analyst-selected,Section 3.4.1,Illustrative assumption — not measured PV performance
+PAR002,Nd,25,kg N,Analyst-selected,Section 3.4.1,Illustrative assumption — not measured PV performance
+PAR003,r,4,kg source COD/kg nitrate-N,Analyst-selected,Section 3.4.1,Illustrative assumption — not measured PV performance
+PAR004,x,1,fraction,Analyst-selected,Section 3.4.1,Illustrative assumption — not measured PV performance
+PAR005,f,0.8,fraction,Analyst-selected,Section 3.4.1,Illustrative assumption — not measured PV performance
+PAR006,k,0.35,Nm³/kg methane-COD,Stoichiometric approximation,Section 3.4.1,Physical/stoichiometric convention; verify reference conditions
+PAR007,H,9.9722,kWh/Nm³,Assumed LHV,Section 3.4.1,Physical/stoichiometric convention; verify reference conditions
+PAR008,eta,0.35,fraction,Analyst-selected,Section 3.4.1,Illustrative assumption — not measured PV performance
+PAR009,e,1,kg purchased COD/kg source COD,Analyst-selected,Section 3.4.1,Illustrative assumption — not measured PV performance
+PAR010,AD auxiliary,15,kWh,Analyst-selected,Section 3.4.1,Illustrative assumption — not measured PV performance
+PAR011,Reference auxiliary,5,kWh,Analyst-selected,Section 3.4.1,Illustrative assumption — not measured PV performance

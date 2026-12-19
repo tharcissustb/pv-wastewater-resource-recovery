@@ -1,0 +1,16 @@
+Panel ID,Panel,Data class,Dataset sheet,Quantity / content,Supplement,Source / equation,Interpretive boundary
+FIG01A,1a,Conceptual,Concepts,Manufacturing origin → candidate duties,S4,GAO2024156523; GE2026110209; LAI2017113; GU2026133708; BRAILOVSKY2024112536,Author synthesis; conditional associations
+FIG01B,1b,Derived,F1_Loads,F load (kg/day),S4,"SRC0006 / Chen2022, Table 1, p.169",Products of reported central descriptors; not time-matched
+FIG01C,1c,Derived,F1_Loads,COD and TN loads (kg/day),S4,"SRC0006 / Chen2022, Table 1, p.169",TN not nitrate-N
+FIG01D,1d,Derived,F1_Loads,Flow and pollutant shares (%),S4,"SRC0006 / Chen2022, Table 1, p.169",Excludes domestic wastewater
+FIG02A,2a,Conceptual,Concepts,Fluoride routes and outputs,S5,HU2024126879; FU2025168353; BELKADA2024585,"Candidate outputs, not qualified products"
+FIG02B,2b,Conceptual,Concepts,Nitrogen routes and outputs,S6,Zhou2026; GU2026133708; Kinidi2018,Species-dependent
+FIG02C,2c,Conceptual,Concepts,Organic carbon uses,S7,WU2024105105; RamosSuarez2021; LAI2017113,No additive COD credit
+FIG03A,3a,Conceptual,Concepts,Conditional reclamation,S8,BRAILOVSKY2024112536; WANG2025123858; QIU2022131225,Not a universal validated train
+FIG03B,3b,Illustrative derived,F3_Concentration,150 recovery samples × two rejection cases,S8,Conservation equation; assumed R and r,"No reactions, accumulation or other outlets"
+FIG03C,3c,Mixed derived,F3_Water,Sequential volume (m³),S8,"SRC0029 / QIU2022131225, pp.6–7 (R1 locator)",Simulated semiconductor wastewater stage inputs; 100 m³ assumed; not measured PV reuse.
+FIG04A,4a,Illustrative derived,F4_Energy,Five electricity bars (kWh),S9–S10,R4 scenario inputs; F4_Inputs,Not measured PV electricity
+FIG04B,4b,Illustrative derived,F4_Donor,101 diversion samples × 3 plotted curves,S9–S10,R4 donor equation,B=100 and 150 curves coincide
+FIG04C,4c,Illustrative derived,F4_PriceGrid,101 × 81 grid,S9–S10,R4 normalized price threshold,h=0; B=M; x=1
+FIG04D,4d,Illustrative derived,F4_ValueGrid,201 × 151 grid,S9–S10,R4 operating-value equation,h=20; f=.8; e=1; x=1
+FIG05,5,Conceptual,Concepts,Six-gate screening,S12–S14,Author synthesis; ISO14040; ISO14044,Not a validated optimizer

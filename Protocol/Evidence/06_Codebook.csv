@@ -1,0 +1,31 @@
+CODEBOOK,,
+Definitions from Section 2 and workbook governance; no numerical evidence-class hierarchy.,,
+,,
+Dimension,Code / status,Definition
+Evidence class,A,Actual PV wastewater at factory or pilot scale
+Evidence class,B,Actual PV wastewater at laboratory scale
+Evidence class,C,Synthetic PV wastewater
+Evidence class,D,Semiconductor wastewater comparators
+Evidence class,E,"Other wastewater comparators, including out-of-scope PV routes"
+Evidence class,F,"Reviews, standards, policy documents and comparative assessments by evidence function"
+Evidence class,G,Author-derived calculations
+Evidence class,U,Unresolved provenance or scale; not a class or quality score
+Verification,Manuscript extracted,Copied or derived from supplied manuscript; not independently verified
+Verification,Metadata verified,Publisher or authoritative registry checked
+Verification,Verified — full text,Claim checked against original full publication
+Verification,Verified — abstract,Claim checked against accessible abstract only
+Verification,Verified — calculation,Independently reproduced numerical result
+Verification,Pending verification,Evidence not yet checked
+Verification,Correction required,Discrepancy requires resolution
+Verification,Not applicable,Criterion does not apply
+Identifier,SRC,Source ID; stable within this release
+Identifier,CIT,Individual citation-key occurrence
+Identifier,BIB,Raw bibliography entry
+Identifier,E,Evidence record
+Identifier,PAR,Model input
+Identifier,EQ,Equation
+Identifier,AUD,Audit item
+Identifier,G1–G6,Decision gates
+Identifier,C1–C4,Scientific contributions
+Identifier,NR,Not reported/extracted; never zero
+Identifier,R/D/P,Reported descriptor/design influent/pilot feed (Table 1)

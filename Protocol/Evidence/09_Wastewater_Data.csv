@@ -1,0 +1,16 @@
+WASTEWATER DATA,,,,,,,,,,,
+Table 1 extracted verbatim in reported bases; ranges and NR retained; original-source validation pending.,,,,,,,,,,,
+,,,,,,,,,,,
+Data ID,Source ID,Key,Stream / data basis,Q (m³/day),pH,F (mg/L),N (mg N/L),COD (mg/L),Engineering implication,TeX line,Verification
+T1-01,SRC0006,Chen2022,"Chen et al ., concentrated alkaline (R)",700,12--14,45,350 (TN),60,"Alkalinity, N speciation; compatibility before blending.",400,Supported — original descriptors
+T1-02,SRC0006,Chen2022,"Chen et al ., concentrated acidic (R)",900,$<2$,"6,000","1,300 (TN)",50,Concentrated F recovery candidate; acidity and donor scarcity.,401,Supported — original descriptors
+T1-03,SRC0006,Chen2022,"Chen et al ., general industrial (R)","3,000",3--4,70,200 (TN),40,High hydraulic duty; water quality still needs verification.,402,Supported — original descriptors
+T1-04,SRC0042,feng2020project,"Feng et al ., fluoride-containing (D)",430,2--6,350,NR,750,Acid/fluoride pretreatment; mixed chemical inventory.,403,Supported — original descriptors
+T1-05,SRC0042,feng2020project,"Feng et al ., organic (D)",350,6--9,$<10$,NR,850,BOD 360; donor usability requires testing.,404,Supported — original descriptors
+T1-06,SRC0042,feng2020project,"Feng et al ., particle-containing (D)",100,6--9,$<10$,NR,"1,500","SS 1,500; separate particles before biological or membrane treatment.",405,Supported — original descriptors
+T1-07,SRC0007,LAI2017113,"Lai et al ., residual PEG-containing (R)",NR,6--8,NR,NR,"2,000--3,100",Historical substrate; distinct from variable plant influent.,406,Supported — original descriptors
+T1-08,SRC0007,LAI2017113,"Lai et al ., operating plant influent (R)",NR,NR,NR,NR,"1,064--13,130",Large organic-load variability; not a methane yield.,407,Supported — original descriptors
+T1-09,SRC0010,HU2024126879,"Hu et al ., acidic crystallization feed (P)",NR,2.23--3.20,"800--3,000",NR,NR,"Control speciation, calcium dosing and residual fluoride.",408,Supported — original descriptors
+T1-10,SRC0012,FU2025168353,"Fu et al , crystallization pilot feed (P)",NR,2.1--9.4,"450--2,500",NR,NR,Variable feed chemistry; supersaturation control.,409,Supported — original descriptors
+T1-11,SRC0015,GU2026133708,"Gu et al ., PECVD wastewater (R)",NR,12--14,NR,"2,000--4,000 (A)",NR,"Reported source-matrix range; pilot operating wastewater 2,000--3,000 mg N/L.",410,Correction required
+T1-12,SRC0017,LIU2026134799,"Liu et al , ammonia-scrubber wastewater (R)",NR,11--12,NR,"4,394 (A)",24.69,Conditioning and free-ammonia control; low COD relative to N.,411,Feed numerics unresolved; qualify

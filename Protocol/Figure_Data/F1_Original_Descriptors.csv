@@ -1,0 +1,5 @@
+Stream,Flow central m³/d,Flow ±,pH,COD central mg/L,COD ±,F central mg/L,F ±,TN central mg/L,TN ±,Source locator,Plot inclusion
+Concentrated alkaline,700,100,12–14,60,30,45,25,350,50,SRC0006; publisher Table 1,Yes
+Concentrated acidic,900,100,<2,50,20,6000,2000,1300,200,SRC0006; publisher Table 1,Yes
+General industrial,3000,300,3–4,40,20,70,30,200,50,SRC0006; publisher Table 1,Yes
+Domestic,400,50,6–9,350,50,,,30,5,SRC0006; publisher Table 1,No; F not reported

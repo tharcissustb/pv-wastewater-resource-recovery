@@ -1,0 +1,7 @@
+TABLE TRACEABILITY,,,,,
+Three compiled manuscript tables; row-level Table 1 and 2 seeds populated; Table 3 detailed audit pending.,,,,,
+,,,,,
+Table ID,PDF page,Label,Subject,Register,Status
+TAB01,5,tab:characteristics,Wastewater characteristics,09_Wastewater_Data,12 rows triaged; Liu numerics withheld; Gu basis corrected
+TAB02,13,tab:evidence,Comparative process engineering evidence,07_Evidence_Register; 10–12,"20 grouped rows triaged; selected checks, remaining qualifications"
+TAB03,15,tab:qualification,Evidence and acceptance criteria,Table 3 / Section 3.3,10 author-proposed criteria mapped; not validated specifications

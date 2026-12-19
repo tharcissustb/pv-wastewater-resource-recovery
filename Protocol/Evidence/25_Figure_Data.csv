@@ -1,0 +1,7 @@
+FIGURE DATA,,,,,,,
+Phase 1 seed: Figure 1d shares linked to mass-balance formulas; remaining figure datasets pending.,,,,,,,
+,,,,,,,
+Figure / panel,Stream,Flow share,F share,COD share,TN share,Data origin,Status
+FIG01D,Concentrated alkaline,0.15217391304347827,0.005583621377293273,0.2028985507246377,0.12158808933002481,18_Mass_Balances,Formula reconstruction
+FIG01D,Concentrated acidic,0.1956521739130435,0.9571922361074182,0.21739130434782608,0.5806451612903226,18_Mass_Balances,Formula reconstruction
+FIG01D,General industrial,0.6521739130434783,0.03722414251528849,0.5797101449275363,0.2977667493796526,18_Mass_Balances,Formula reconstruction

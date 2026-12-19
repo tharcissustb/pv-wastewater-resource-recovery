@@ -1,7 +1,7 @@
 import unittest
 from dataclasses import replace
-from src.decision_gates import *
-from src.archetypes import examples
+from Codes.decision_gates import *
+from Codes.archetypes import examples
 class GateTests(unittest.TestCase):
     def setUp(self): self.base=[Requirement(g,g,True,'satisfied','Hypothetical verified record') for g in GATES]
     def test_pass(self): self.assertEqual(screen(self.base)['disposition'],'admissible_for_comparison')

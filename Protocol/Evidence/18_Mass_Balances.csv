@@ -1,0 +1,8 @@
+MASS BALANCES,,,,,,,,,
+Initial Eq. 1 / Figure 1 calculation; central descriptors not time-matched measurements.,,,,,,,,,
+,,,,,,,,,
+Stream,Q m³/d,F mg/L,COD mg/L,TN mg N/L,F kg/d,COD kg/d,TN kg N/d,Source ID,Status
+Concentrated alkaline,700,45,60,350,31.5,42,245,SRC0006,Manuscript inputs
+Concentrated acidic,900,6000,50,1300,5400,45,1170,SRC0006,Manuscript inputs
+General industrial,3000,70,40,200,210,120,600,SRC0006,Manuscript inputs
+Total,4600,,,,5641.5,207,2015,,Formula result

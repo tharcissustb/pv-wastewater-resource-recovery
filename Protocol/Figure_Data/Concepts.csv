@@ -1,0 +1,25 @@
+Panel ID,Origin / node,Path / rule,Supporting keys / method,Boundary
+FIG01A,Texturing / etching,"Acidic F, nitrate; selective separation",GAO2024156523; Chen2022,Manufacturing-dependent; composition not universal
+FIG01A,PECVD scrubbing,Alkaline ammonium; conditioning and N treatment,GU2026133708,Raw source pH is not reactor pH
+FIG01A,Wafering / cleaning,"Particles, variable COD; pretreatment and reuse",GE2026110209; LAI2017113; BRAILOVSKY2024112536,Historical feed not necessarily contemporary
+FIG02A,Fluoride-bearing feed,Precipitation → mixed solids,GAO2024156523; YU2024155391,Removal not qualified recovery
+FIG02A,Fluoride-bearing feed,Seeded crystallization → candidate mineral,HU2024126879; FU2025168353,Harvest attribution and bulk purity needed
+FIG02A,Fluoride-bearing feed,Selective separation → concentrate/media,BELKADA2024585; DJOUADIBELKADA2018108,Residual burden remains
+FIG02B,Species-specific N feed,Nitrate reduction → N2 + residuals,Zhou2026,"Temperature, sulfate and donor duty"
+FIG02B,Species-specific N feed,Ammonium conversion → N2 + residual N,GU2026133708; GU2026123868,Conditioning and polishing required
+FIG02B,Species-specific N feed,Ammonia capture → candidate N product,Kinidi2018; WARD201857; tarpeh2018electrochemical,Comparators do not establish PV product acceptance
+FIG02C,Accessible organic COD,Donor utilization → N treatment service,WU2024105105,Usable fraction requires measurement
+FIG02C,Accessible organic COD,Fermentation → candidate VFAs,RamosSuarez2021,No additive credit for same COD
+FIG02C,Accessible organic COD,Anaerobic digestion → candidate methane,LAI2017113; 10.3389/fenrg.2020.00063,No verified industrial PV methane yield
+FIG03A,F-rich feed,Selective F treatment → UF/RO if compatible,WANG2025123858; QIU2022131225,Conditional compatibility
+FIG03A,N-rich feed,Species-compatible treatment → UF/RO if compatible,Zhou2026; GU2026133708,Residual N and sulfate may constrain reuse
+FIG03A,Other/rinse feed,Compatible pretreatment → UF/RO if compatible,BRAILOVSKY2024112536; QIU2022131225,Destination quality must be demonstrated
+FIG03A,UF/RO,Accepted reuse; residuals to controlled outlets,QIU2022131225; WANG2025123858,Acceptance not assumed; residual balance required
+FIG05,G1,Stream characterization,Author-derived screening protocol; S12–S14,Mandatory unmet → exclude/redesign; mandatory unresolved → investigate
+FIG05,G2,Common water services,Author-derived screening protocol; S12–S14,Mandatory unmet → exclude/redesign; mandatory unresolved → investigate
+FIG05,G3,Treatment compatibility,Author-derived screening protocol; S12–S14,Mandatory unmet → exclude/redesign; mandatory unresolved → investigate
+FIG05,G4,Resource allocation,Author-derived screening protocol; S12–S14,Mandatory unmet → exclude/redesign; mandatory unresolved → investigate
+FIG05,G5,Output qualification,Author-derived screening protocol; S12–S14,Mandatory unmet → exclude/redesign; mandatory unresolved → investigate
+FIG05,G6,Equivalent-service comparison,Author-derived screening protocol; S12–S14,Mandatory unmet → exclude/redesign; mandatory unresolved → investigate
+FIG05,Optional claims,Withhold unsupported credits; retain physical burdens,S12–S14; ISO14040; ISO14044,Author-derived; no validation
+FIG05,Mandatory gates satisfied,"Admissible for comparison, not automatically optimal",S13; src/decision_gates.py,Supplied statuses require expert judgment

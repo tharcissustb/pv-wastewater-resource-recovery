@@ -1,0 +1,421 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=21mm,headheight=14pt]{geometry}
+\usepackage{booktabs,tabularx,array,amsmath,amssymb,url,caption,fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{fancy}\fancyhf{}\lhead{\small PV wastewater: supplementary material}\rhead{\small Engineering evidence and methods}\cfoot{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\thesection}{S\arabic{section}}\renewcommand{\thetable}{S\arabic{table}}\renewcommand{\theequation}{S\arabic{equation}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\captionsetup{font=small,labelfont=bf,hypcap=false,skip=5pt,justification=raggedright,singlelinecheck=false}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.19}\emergencystretch=3em
+\newcommand{\tabnote}[1]{\par\smallskip{\small\textit{Note.} #1}\par}
+\begin{document}
+\thispagestyle{plain}
+{\LARGE\bfseries Supplementary Material: Extended Engineering Evidence, Methods and Reproducibility\par}
+\smallskip
+{\normalsize Believe Bizimana, Wang Saige, Norbert Manirakiza and Tharcisse Ndayipfukamiye\par}
+\smallskip
+Supplement to \textit{Sustainable water reuse and resource recovery from photovoltaic manufacturing wastewater}. References in square brackets follow the main manuscript bibliography; the citation-number crosswalk provides stable source IDs. This supplement retains Sections S1--S14. Material A contains the historical evidence audit; Material B contains figure data.\par
+\section{Review methodology and literature retrieval}
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Review design, eligibility and audit scope.}
+\small\begin{tabularx}{\linewidth}{@{}p{.24\linewidth}Y@{}}\toprule
+Element & Operational specification\\\midrule
+Design & Critical narrative review; no exhaustive search, pooled effect or systematic-review claim. SANRA informs reporting, not primary-study validity [31].\\
+Eligibility & Crystalline-silicon manufacturing streams, treatment/recovery, water-service obligations and comparative assessment. Non-PV sources only as explicitly bounded comparators.\\
+Exclusions & End-of-life module recycling and solar-powered municipal treatment outside primary scope; duplicate copies and non-publication files not independent evidence.\\
+Retrieval & Pre-existing bibliography; targeted update 17 November 2026 via publisher records, PubMed, Chinese journals, official sources and citation chaining; subsequent targeted revisions. Exact historical search strings/counts unavailable.\\
+Reconciliation & Match DOI/title; separate original access, selected claim verification and criterion appraisal. Preserve permanent IDs; document unresolved records.\\
+\bottomrule\end{tabularx}
+\end{minipage}\par
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Historical R1 audit and current R9 citation coverage.}
+\small\begin{tabularx}{\linewidth}{@{}Y r Y@{}}\toprule
+Record & Count & Interpretation\\\midrule
+R1 source IDs / local PDF matches & 106 / 83 & Availability is not appraisal.\\
+R1 extracted pages / online retrieval records & 1,146 / 23 & Varying access completeness.\\
+R1 checks / sources checked & 73 / 55 & Selected claim/scope checks only.\\
+R1 appraisal records / open & 954 / 889 & 65 findings recorded; not a quality score.\\
+R1 candidate passages / citation occurrences & 486 / 490 & Navigation and historical map.\\
+R9 active main sources / permanent IDs & 120 / 120 & 14 new IDs; reconcile with historical ledger.\\
+\bottomrule\end{tabularx}
+\tabnote{Counts describe distinct revision snapshots; no reconstructed screening flow or completed appraisal is claimed.}
+\end{minipage}\par
+\section{Evidence classification and critical appraisal}
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Evidence classes and interpretation limits.}
+\small\begin{tabularx}{\linewidth}{@{}l p{.43\linewidth}Y@{}}\toprule
+Class & Definition & Permitted interpretation\\\midrule
+A & Actual PV factory/pilot & Site and operating-boundary evidence.\\
+B & Actual PV laboratory & Direct matrix; not industrial validation.\\
+C & Synthetic PV wastewater & Mechanisms conditional on matrix fidelity.\\
+D & Semiconductor comparator & Conditional transfer; actual/synthetic distinguished.\\
+E & Other wastewater comparator & Bounded mechanistic or methodological transfer.\\
+F & Review, standard, policy or comparative assessment & Evidence function; primary origin tracked separately.\\
+G & Author-derived calculation & Conditional, assumption-dependent result.\\
+U & Provenance or scale unresolved & Not an eighth evidence class or quality grade.\\
+\bottomrule\end{tabularx}
+\end{minipage}\par
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Nine appraisal criteria and minimum extraction records.}
+\small\begin{tabularx}{\linewidth}{@{}l p{.29\linewidth}Y@{}}\toprule
+ID & Dimension & Record or question\\\midrule
+AP01 & Matrix provenance & Stage, actual/synthetic origin, species and conditioning.\\
+AP02 & Scale / boundary & Raw throughput, recycle, volume and plant boundary.\\
+AP03 & Conditions / duration & pH, temperature, HRT, loading, disturbances.\\
+AP04 & Methods / controls & Analytical methods, comparisons and limitations.\\
+AP05 & Endpoint basis & Numerator, denominator, unit and period.\\
+AP06 & Water service & Quality and intended destination; actual acceptance.\\
+AP07 & Product attribution & Bulk composition, external inputs, stocks, harvest and use.\\
+AP08 & Residual burdens & Energy, chemicals, emissions, liquids and solids.\\
+AP09 & Uncertainty / transfer & Variability, assumptions, sensitivity and limits.\\
+\bottomrule\end{tabularx}
+\tabnote{Record source ID, locator, access, status and rationale. Missing reporting is not zero; non-applicability requires justification. Candidate passages do not establish appraisal.}
+\end{minipage}\par
+\section{Comparative positioning and contributions}
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Relation to prior research and bounded contributions.}
+\small\begin{tabularx}{\linewidth}{@{}p{.35\linewidth}Y@{}}\toprule
+Prior work & Focus of this review\\\midrule
+Gao [3]; Brailovsky [2] & C1: matrix/scale/endpoint applicability; modeled circularity is not accepted reuse.\\
+Wang [9]; Jiang [115] & C2: cross-resource competition and attribution; product-oriented fluoride recovery already addressed in prior work.\\
+Su [22]; Clack [23]; Golmohammadi [24] & C3: common industrial services, mandatory gates and qualified credits; integration and LCA are not themselves novel.\\
+\bottomrule\end{tabularx}
+\tabnote{Former C1 maps to C1; former C2 to C1/C2; former C3 to C2; former C4 to C3. Positioning is bounded to examined literature.}
+\end{minipage}\par
+\section{Manufacturing characterization and nominal loads}
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Reported central descriptors and calculated daily loads, Chen et al. [4], Table 1, p. 169.}
+\small\begin{tabularx}{\linewidth}{@{}Y r r r r@{}}\toprule
+Stream & Flow (m$^3$/d) & F (mg/L) & COD (mg/L) & TN (mg/L)\\\midrule
+Alkaline & 700 & 45 & 60 & 350\\
+Acidic & 900 & 6000 & 50 & 1300\\
+General & 3000 & 70 & 40 & 200\\
+\bottomrule\end{tabularx}
+\end{minipage}\par
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Calculated load reconstruction (main Figure 1).}
+\small\begin{tabularx}{\linewidth}{@{}Y r r r@{}}\toprule
+Stream & F (kg/d) & COD (kg/d) & TN (kg/d)\\\midrule
+Alkaline & 31.5 & 42 & 245\\
+Acidic & 5400 & 45 & 1170\\
+General & 210 & 120 & 600\\
+Total & 5641.5 & 207 & 2015\\
+Acidic share (\%) & 95.7 & 21.7 & 58.1\\
+\bottomrule\end{tabularx}
+\end{minipage}\par
+\begin{equation}L_{i,j}=Q_jC_{i,j}/1000.\end{equation} Acidic flow share is 19.6\%; nominal mixed F is 1226.4 mg/L; remaining streams contain 241.5 kg F/d. Total COD/TN is 0.103, not donor-eligible COD/nitrate-N. Products of central descriptors are not synchronized observations. Material B retains original spreads without presuming a statistical distribution.
+
+\section{Fluoride separation and mineral recovery}
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Selected fluoride endpoints, process boundaries and applicability.}
+\small\begin{tabularx}{\linewidth}{@{}p{.22\linewidth}p{.33\linewidth}Y@{}}\toprule
+Study / matrix & Reported evidence & Interpretive limitation\\\midrule
+Hu [7]; actual PV & F 800--3000 mg/L; pH 2.23--3.20; crystallization efficiency 45--63\%; residual 20--30 mg/L. & Original Eq. (1) distinguishes crystallization efficiency from attributable harvested F; surface composition is not bulk purity.\\
+Fu [8]; actual PV pilot & F 450--2500 mg/L; raw flow 5 m$^3$/h; reflux 25 m$^3$/h; residual below 10 mg/L; CaF$_2$ content above 85\%. & Selected conditions; nominal circulation 30 m$^3$/h is not raw throughput. Product acceptance remains separate.\\
+Yu [34]; synthetic PV batch & F 2000 mg/L; Ca/F 0.5; pH 8; removal 99.00\%; residual 19.93 mg/L. & Batch synthetic endpoint; do not assume actual-feed industrial performance.\\
+Wang [9]; integrated experiment & Reported F recovery 99.7\%; UF/RO 70/40\%; concentrate recycle. & Study-specific recovery denominator and residual inventory; not facility-wide attributed recovery.\\
+Jiang [115]; review & Product-oriented recovery, source-derived fluorine and impurity constraints. & Overlap with output qualification; abstract/introduction-level positioning, not independent primary yield.\\
+\bottomrule\end{tabularx}
+\end{minipage}\par
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Engineering mechanisms and required controls.}
+\small\begin{tabularx}{\linewidth}{@{}p{.26\linewidth}Y Y@{}}\toprule
+Pathway & Mechanism & Required verification\\\midrule
+Precipitation / seeded crystallization & $\mathrm{Ca^{2+}+2F^-\rightarrow CaF_2(s)}$; saturation depends on free-ion activities. & pH, Ca/F, fluorosilicate, silica, competing mineral phases, seeds and residual F.\\
+Adsorption / electrocoagulation / ED & Residual-ion separation and transfer to media, sludge or concentrate. & Competing ions, regeneration, electrode and energy demand; residual destination.\\
+Harvest qualification & Dry mass, bulk phase content, current-feed attribution. & Close external balance; document specification, acceptance and actual displacement.\\
+\bottomrule\end{tabularx}
+\end{minipage}\par
+Pure CaF$_2$ contains 0.48667 kg F/kg mineral. Removal, crystallization efficiency, harvest, attributable recovery and qualified substitution are distinct endpoints (S11).
+
+\section{Nitrogen transformation and nutrient recovery}
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Species-specific nitrogen evidence and operating boundaries.}
+\small\begin{tabularx}{\linewidth}{@{}p{.23\linewidth}p{.37\linewidth}Y@{}}\toprule
+Study / duty & Reported result & Applicability and limitations\\\midrule
+Zhou [10]; nitrate pilot & 270 d; at 25.8--27.2 $^\circ$C and 1 h HRT nitrate removal 88.2\%; colder operation lower; sulfate 7.23 mg/mg nitrate-N. & Temperature and HRT dependent; sulfate and alkalinity are part of residual duty.\\
+Gu [11]; ammonium pilot & 35 m$^3$; 175 d; stable TN removal 65--80\%; NRR 0.25--0.40 kg N m$^{-3}$ d$^{-1}$. & General 2000--4000, source 2000--3500 and results 2000--3000 mg ammonium-N/L descriptors; dilution/conditioning separate.\\
+Gu [12]; two-stage PN/A & NRR 0.70--1.20 kg N m$^{-3}$ d$^{-1}$; reported operating cost reduction ~30\%. & Specific reference, reactor denominator and operating boundary.\\
+Liu [33]; partial nitrification & 140 d; DO 0.2--0.5 mg/L; HRT 6--12 h; nitrite accumulation 93 $\pm$ 1\%. & Abstract-level; not TN removal. Exact raw feed concentrations unresolved.\\
+Ammonia capture / nutrient products & Stripping, membrane contactors or selective ion separation. & Capture and purity require separate measurement; chemical inputs and actual use remain required.\\
+\bottomrule\end{tabularx}
+\end{minipage}\par
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Stoichiometric and decision constraints.}
+\small\begin{tabularx}{\linewidth}{@{}p{.26\linewidth}Y Y@{}}\toprule
+Route & Engineering basis & Required qualification\\\midrule
+Heterotrophic nitrate reduction & Theoretical 2.86 kg COD/kg nitrate-N; 1.71 for nitrite-N. & Biomass and competing acceptors increase actual requirement; use measured donor effectiveness.\\
+Sulfur autotrophic & Inorganic electron donor replaces organic duty. & Sulfate, acidity, temperature and nitrate residual.\\
+PN/A & Ammonium and nitrite conversion; residual nitrate possible. & Not standalone nitrate-only treatment; free-ammonia and inhibitors.\\
+Product capture & Distinguish removal from collected nutrient mass. & Product identity, purity, attribution and off-take.\\
+\bottomrule\end{tabularx}
+\end{minipage}\par
+The Gu concentration distinctions are retained from the R10 selected source checks; do not equate them with the conditioned reactor influent. No industrial nitrogen-product substitution yield is inferred.
+
+\section{Organic carbon characterization and valorization}
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Organic-carbon evidence, controls and limitations.}
+\small\begin{tabularx}{\linewidth}{@{}p{.30\linewidth}Y@{}}\toprule
+Evidence / control & Scientific interpretation\\\midrule
+Lai [5] & Historical plant COD 1064--13130 mg/L; residual PEG wastewater 2000--3100 mg/L. External substrate contributions and treatment history prevent native methane attribution.\\
+Chen [4] & Actual biological treatment used approximately 400--600 mg/L glucose supplementation; supports donor limitation but not an industrial carbon-allocation coefficient.\\
+BMP and inhibition [80, 90, 91] & Use inoculum blank, positive control, substrate-specific test, gas composition, actual feed inhibition and methane loss accounting; batch BMP not continuous delivered yield.\\
+\bottomrule\end{tabularx}
+\end{minipage}\par
+\section{Water reclamation and residual management}
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Comparator-informed membrane inputs and water balance (main Figure 3).}
+\small\begin{tabularx}{\linewidth}{@{}p{.30\linewidth}Y@{}}\toprule
+Item & Reported or derived basis\\\midrule
+Qiu [15] & Simulated semiconductor wastewater comparator; selected UF/RO recoveries 85/70\%. RO flux declines 7.51/19.18/21.78\% at 50/70/80\% recovery.\\
+Wang [9] & 70/40\% in a recirculating experimental configuration; stage multiplication not net facility recovery.\\
+Once-through scenario & 100 m$^3$ feed $\rightarrow$ 15 UF reject + 25.5 RO concentrate + 59.5 RO permeate (m$^3$); zero closure residual.\\
+Destination qualification & Cooling, washing and process rinse have different limits. Monitor scaling, fouling, concentrate inventory and accepted quality; no measured reuse claim.\\
+\bottomrule\end{tabularx}
+\end{minipage}\par
+For a nonreactive single stage at steady state, observed rejection $r_i=1-C_{p,i}/C_{f,i}$ and recovery $R_w<1$ give \[C_{c,i}/C_{f,i}=\frac{1-R_w(1-r_i)}{1-R_w}.\] With complete rejection the factors at 70/85/95\% recovery are 3.33/6.67/20. Material B contains the plotted coordinates; this is not a scaling model.
+
+\section{Carbon-allocation model and analytical derivations}
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Baseline model parameters (constructed Class G scenario).}
+\small\begin{tabularx}{\linewidth}{@{}l p{.37\linewidth}r Y@{}}\toprule
+Symbol & Meaning & Value & Unit / basis\\\midrule
+$M$ & Dual-eligible COD & 100 & kg COD; assumption\\
+$N_d$ & Nitrate removal duty & 25 & kg N; assumption\\
+$r$ & Donor requirement & 4 & kg COD/kg N; assumption\\
+$x$ & Diversion fraction & 1 & Full diversion\\
+$k$ & Methane conversion & 0.35 & Nm$^3$/kg methane-COD; ideal\\
+$f=gc$ & Delivered methane-COD fraction & 0.80 & Assumption; generation $g$, capture $c$\\
+$H$ & Methane LHV & 9.9722 & kWh/Nm$^3$; convention\\
+$\eta$ & Electric conversion & 0.35 & Assumption\\
+$\Delta E_{\rm aux}$ & Incremental auxiliary demand & 10 & kWh; AD 15, reference 5\\
+$e$ & Purchased donor replacement & 1 & kg purchased/kg source COD\\
+$q,h$ & Normalized price / other cost & 0.8, 20 & kWh/kg purchased COD; kWh-eq (adverse scenario)\\
+\bottomrule\end{tabularx}
+\end{minipage}\par
+$B=rN_d$ is source-equivalent donor duty. For a homogeneous dual-eligible pool, fixed treatment duty and no useful COD return from AD:
+\begin{equation}D(x)=\max\{0,B-(1-x)M\},\quad \Delta D=D(x)-D(0).\end{equation}
+\begin{equation}\Delta E=kfxMH\eta-\Delta E_{\rm aux}(x).\end{equation}
+\begin{equation}\Delta V=p_E\Delta E-p_Ce\Delta D-\Delta K.\end{equation}
+With $z=xM$, subtracting the reference deficit yields $\Delta D=\min\{z,\max(0,B-M+z)\}$; hence $0\le\Delta D\le z$. The donor-free fraction is $\max(0,1-B/M)$ for $M>0$. Dry standard methane at 273.15 K and 101.325 kPa gives $k\approx22.414/64\approx0.35$; it is not an empirical yield.
+\[q=p_C/p_E,\quad h=\Delta K/p_E,\quad q^*=\frac{\Delta E-h}{e\Delta D},\qquad f^*=\frac{\Delta E_{\rm aux}+qe\Delta D+h}{kxMH\eta}.\]
+Require $p_E>0$, $e>0$, $0\le x,f,\eta\le1$. The price root is undefined for zero incremental donor; the fraction root requires positive denominator. A negative price root cannot support positive value at nonnegative price; $f^*>1$ is infeasible. At $x=0$, incremental costs and auxiliary demand are zero. Partial diversion has no assumed linear energy law.
+
+\clearpage
+\section{Sensitivity analysis and additional results}
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Numerical baseline and full-diversion sensitivity (main Figure 4).}
+\small\begin{tabularx}{\linewidth}{@{}Y r Y@{}}\toprule
+Scenario / quantity & Value & Unit or fixed condition\\\midrule
+Delivered methane & 28.00 & Nm$^3$\\
+Gross / net AD electricity & 97.72756 / 82.72756 & kWh\\
+Reference / incremental electricity & $-5$ / 87.72756 & kWh\\
+Baseline price threshold & 0.8773 & kWh/kg purchased COD; $h=0$\\
+Duty $B=50$ & 1.7546 & Separate duty scenario; $h=0$\\
+Replacement $e=1.5$ & 0.5849 & Other baseline conditions fixed\\
+Methane fraction $f=0.4$ & 0.3886 & Other baseline conditions fixed\\
+Other costs $h=20$ & 0.6773 & Baseline duty\\
+Normalized value, $q=0.8,h=20$ & $-12.27244$ & kWh-eq; $B=100$\\
+Same costs, $B=50$ & 27.72756 & Separate duty; not equivalent to $B=100$\\
+\bottomrule\end{tabularx}
+\end{minipage}\par
+Grids: 101 diversion points for each of four duties; price surface 81 $\times$ 101; value surface 151 $\times$ 201. These are deterministic scenarios, not uncertainty distributions. Full data: Material B and Codes.
+
+\section{Recovered-product attribution and qualification}
+\begin{equation}m_{F,p}=m_pw\frac{2M_F}{M_{\mathrm{CaF_2}}};\qquad I_{\rm PV}+I_{\rm ext}+S_0=O_p+O_{\rm other}+S_1.\end{equation}
+\begin{equation}\max(0,O_p-I_{\rm ext}-S_0)\le A_p\le\min(O_p,I_{\rm PV}).\end{equation}
+For 180 kg dry product, $w=0.90$, current feed 100 kg F, external input 10 and opening/closing inventories 5 kg F, the selected phase contains 78.840831 kg F; attributable range 63.840831--78.840831 kg F.
+
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Illustrative closed fluoride balance, kg F.}
+\small\begin{tabularx}{\linewidth}{@{}Y r Y r@{}}\toprule
+Inputs & Mass & Outputs / stock & Mass\\\midrule
+Current feed & 100 & Selected phase & 78.840831\\
+External input & 10 & Other bulk outlets & 28.659169\\
+Opening inventory & 5 & Polishing / final liquid & 1.7 / 0.8\\
+ &  & Closing inventory & 5\\
+Total & 115 & Total & 115\\
+\bottomrule\end{tabularx}
+\tabnote{Other outlets inferred by closure, not measured; attribution bounds are feasible limits, not confidence intervals. No substitution credit without acceptance and displacement.}
+\end{minipage}\par
+\clearpage
+\section{Equivalent-service environmental and economic assessment}
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Assessment specifications and comparison boundaries.}
+\small\begin{tabularx}{\linewidth}{@{}p{.29\linewidth}Y@{}}\toprule
+Item & Required definition\\\midrule
+Functional unit & Wastewater management associated with 1 MWp specification-compliant crystalline-silicon manufacturing output at a declared stage; matched outlet and destination-specific water services. Wafer-only cases require conversion or matched wafer-quality physical unit.\\
+Reference & Optimized compliant treatment with feasible prevention, segregation and existing qualified recovery; not untreated discharge.\\
+Service matching & Record destination demand $W_d$, accepted reuse $A_{j,d}$ and supplementary supply $W_d-A_{j,d}$, with $0\le A_{j,d}\le W_d$.\\
+Boundary & Direct operations, upstream energy/water/chemicals/materials, downstream conditioning/transport/residuals. Include methane and N$_2$O, concentrate and solids.\\
+Substitution & Credit verified incremental functionally equivalent displacement relative to reference only. No double counting gross inventory reductions or allocation.\\
+Economic basis & Capital, replacements, maintenance, downtime, operation, residual disposal, decommissioning; common price year, discount rate, horizon and terminal value.\\
+Uncertainty & Measurement, parameter, structural and scenario uncertainty; adverse and zero-credit cases; separate impact categories and costs.\\
+\bottomrule\end{tabularx}
+\tabnote{Established assessment principles [23, 26, 27]; comparative PV examples [2, 22]. No original complete LCA or TEA claimed.}
+\end{minipage}\par
+For accepted product $U_{j,\ell}$, displacement fraction $s_{j,\ell}$ and common avoided burden $b_{\ell,k}$:
+\[\Delta U_\ell=s_{1,\ell}U_{1,\ell}-s_{0,\ell}U_{0,\ell},\quad
+\Delta J_k=J_{1,k}-J_{0,k}-\sum_\ell b_{\ell,k}\Delta U_\ell.\]
+A negative $\Delta J_k$ favors the candidate only for impact category $k$. For configuration-specific displaced supply, use separate credits. Discounted net present cost is
+\begin{equation}C_j=K_{j,0}+\sum_{t=1}^{T}\frac{K_{j,t}+O_{j,t}-R_{j,t}}{(1+d)^t}-\frac{V_{j,T}}{(1+d)^T}.\end{equation}
+$K$ is capital/replacement, $O$ other costs, $R$ verified revenues, $d$ discount rate, $T$ horizon and $V$ terminal value. Compare $C_1-C_0$ for matched service profiles. Negative difference favors recovery on cost alone.
+
+\section{Decision framework and worked archetypes}
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Operational gate criteria and actions (main Figure 5).}
+\small\begin{tabularx}{\linewidth}{@{}l Y Y@{}}\toprule
+Gate & Mandatory evidence & Action if unresolved\\\midrule
+G1 & Stream origin, synchronized loads, usable substrates & Measure provenance, variability and speciation.\\
+G2 & Matched output, discharge, destination-specific demand & Define reference and supplementary supply.\\
+G3 & Feed compatibility, loading, duration, residual treatment & Controlled pilot and conditioning review.\\
+G4 & Constituent closure and competing treatment duties & Reconcile inventory and replacement inputs.\\
+G5 & Mandatory outlet compliance; separate optional attribution/acceptance & Verify or redesign; withhold unsupported credits.\\
+G6 & Common services and comparative impacts/costs & Compare zero-credit/adverse scenarios.\\
+\bottomrule\end{tabularx}
+\tabnote{Statuses: satisfied, unmet, unresolved, justified not applicable. Mandatory failure excludes; missing mandatory evidence leaves unresolved. Optional benefits cannot compensate failure. Admissible is not optimal.}
+\end{minipage}\par
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Constructed archetype decisions and evidence boundaries.}
+\small\begin{tabularx}{\linewidth}{@{}p{.26\linewidth}Y Y@{}}\toprule
+Configuration & Screening rationale & Disposition\\\midrule
+Fluoride: bulk only & 100 m$^3$/d; 1000 mg/L feed; assumed 25 mg/L bulk outlet exceeds selected 8 mg/L target. & Exclude as specified; target conditional, not universal.\\
+Fluoride: crystallization + polishing & At unchanged flow, separate at least 1.7 kg F/d; maximum current-feed pure CaF$_2$ 205.5 kg/d. & Retain for investigation; actual performance unresolved; mineral credit withheld.\\
+Nitrate: donor priority & 100 kg dual-eligible COD; 25 kg nitrate-N, $r=4$; zero baseline deficit. & Reference candidate; site evidence unresolved.\\
+Nitrate: AD diversion & Full diversion adds 100 kg purchased COD; baseline adverse value $-12.27$ kWh-eq. & Unfavorable operating screen; overall unresolved; methane credit withheld.\\
+Nitrate: PN/A alone / sulfur treatment & PN/A alone incompatible with nitrate-only duty; sulfur route requires sulfate/alkalinity assessment. & Exclude PN/A alone; investigate sulfur conditionally.\\
+\bottomrule\end{tabularx}
+\tabnote{Class G scenarios. Hu [7] motivates assumed intermediate F; GB 30484 applicability must be checked [101]. Nitrate evidence [10, 11, 12]. No empirical site admission.}
+\end{minipage}\par
+Prospective validation: compare independent engineering assessments with measured facility outcomes; track false admission, false exclusion and unresolved cases. Scenario statuses are author-assigned, not automatic inference from literature.
+
+\section{Minimum reporting and reproducibility specification}
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Minimum reporting contract for each configuration.}
+\small\begin{tabularx}{\linewidth}{@{}l Y@{}}\toprule
+Gate & Record fields\\\midrule
+G1 & Stage, actual/synthetic feed, paired flow and chemistry, species, accessible COD, variability.\\
+G2 & Production specification and period, water demand/acceptance, permits and reference.\\
+G3 & Volume, raw/recycled throughput, conditions, duration, reagents and disturbances.\\
+G4 & External inputs, stocks, outlets, purchased donor and gross/net incremental energy.\\
+G5 & Mandatory compliance, representative composition, attribution, use and residual destinations.\\
+G6 & Matched inventory, category-specific impacts, price year, horizon, costs and uncertainty.\\
+\bottomrule\end{tabularx}
+\tabnote{Proposed reporting specification, not a validated standard. Missing data are not zero; withheld credit does not erase physical burdens.}
+\end{minipage}\par
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Reproducibility artifact map.}
+\small\begin{tabularx}{\linewidth}{@{}p{.25\linewidth}Y@{}}\toprule
+Location & Role\\\midrule
+Outputs / Material A & Historical 43-sheet evidence ledger; incomplete appraisal retained.\\
+Outputs / Material B & 14-sheet figure-panel data and provenance; use with R10 source notes.\\
+Data & Selected engineering CSV, citation crosswalk, generated sensitivity grids.\\
+Codes & Engineering models, archetypes, tests, plotting and regeneration scripts.\\
+Protocol & Eligibility, screening, freeze checks, extended R9 technical source and bibliography.\\
+Root files & README, CITATION.cff, LICENSE status, RELEASE\_STATUS, dependencies, SHA-256 manifest.\\
+\bottomrule\end{tabularx}
+\end{minipage}\par
+\textbf{Reproduction (from repository root).} Numerical code uses the Python standard library; plotting needs NumPy and Matplotlib.
+\begin{verbatim}
+python -m unittest discover -s Codes -p "test_*.py" -v
+python -m Codes.reproduce
+python -m Codes.generate_figures
+\end{verbatim}
+Private development repository: \href{https://github.com/tharcissustb/pv-wastewater-resource-recovery}{\texttt{tharcissustb/pv-wastewater-resource-recovery}}. Check hashes, mass conservation, donor bounds, threshold roots and gate rules. Computational reproduction does not validate facility performance or literature interpretation. Remaining claim appraisal, workbook reconciliation, author approval, licensing and public release are open. Restricted publisher PDFs are not redistribution artifacts.
+
+
+\clearpage
+\section*{Appendix A. Abbreviations and acronyms}
+\addcontentsline{toc}{section}{Appendix A. Abbreviations and acronyms}
+Definitions apply to the main manuscript, supplementary material and figures. Plural forms have the same meaning. Evidence-class and data-basis codes are distinguished below.
+\captionof{table}{Abbreviations, acronyms and selected reporting codes.}
+{\small\renewcommand{\arraystretch}{1.08}
+\begin{tabularx}{\linewidth}{@{}p{.19\linewidth}Y@{}}\toprule
+Abbreviation & Definition\\\midrule
+AD & Anaerobic digestion\\
+AI & Artificial intelligence\\
+BMP & Biochemical methane potential\\
+BOD & Biochemical oxygen demand\\
+BV & Bed volumes\\
+CDI & Capacitive deionization\\
+COD & Chemical oxygen demand\\
+DO & Dissolved oxygen\\
+ED & Electrodialysis\\
+FA & Free ammonia\\
+FBR & Fluidized-bed reactor\\
+FNA & Free nitrous acid\\
+HRT & Hydraulic retention time\\
+IC$_{50}$ & Concentration causing 50\% inhibition\\
+LCA & Life cycle assessment\\
+LHV & Lower heating value\\
+MLD & Minimal liquid discharge\\
+NF & Nanofiltration\\
+NR & Not extracted from the cited record; not zero\\
+NRR & Nitrogen removal rate\\
+PECVD & Plasma-enhanced chemical vapor deposition\\
+PEG & Polyethylene glycol\\
+PERC & Passivated emitter and rear cell\\
+PN & Partial nitrification\\
+PN/A & Partial nitritation/anammox (anaerobic ammonium oxidation)\\
+PV & Photovoltaic\\
+RO & Reverse osmosis\\
+SANRA & Scale for the Assessment of Narrative Review Articles\\
+SBR & Sequencing batch reactor\\
+SS & Suspended solids\\
+TEA & Techno-economic assessment\\
+TN & Total nitrogen\\
+UF & Ultrafiltration\\
+VFA & Volatile fatty acid\\
+ZLD & Zero liquid discharge\\\bottomrule
+\end{tabularx}}
+\smallskip
+{\small\textbf{Reporting codes:} R, reported wastewater descriptors; D, design influent; P, pilot feed; A (Table 1), ammonium-N. Evidence classes A--G and unresolved U are defined in S2; AP01--AP09 denote appraisal criteria; G1--G6 denote decision gates. MWp denotes megawatt-peak; Nm$^3$ denotes normal cubic metres at the stated standard conditions.}
+\clearpage
+\section*{Appendix B. Mathematical symbols and nomenclature}
+\addcontentsline{toc}{section}{Appendix B. Mathematical symbols and nomenclature}
+\captionof{table}{Symbols, definitions and units used in the engineering and comparative assessment.}
+{\footnotesize\renewcommand{\arraystretch}{1.03}\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}p{.20\linewidth}Y p{.25\linewidth}@{}}\toprule
+Symbol & Definition & Unit\\\midrule
+$L_{i,j}$ & Nominal constituent load & kg/d\\
+$Q_j$ & Stream flow & m$^3$/d\\
+$C_{i,j}$ & Constituent concentration & mg/L\\
+$C_{f,i},C_{p,i},C_{c,i}$ & Feed, permeate and concentrate concentration & mg/L (consistent basis)\\
+$R_w,r_i$ & Water recovery; observed solute rejection & Dimensionless\\
+$M$ & Dual-eligible COD inventory & kg COD\\
+$N_d$ & Nitrate-N removal duty & kg N\\
+$r,B$ & Operational donor coefficient; source-equivalent duty ($rN_d$) & kg COD/kg N; kg COD\\
+$x,z$ & Diverted fraction; diverted COD ($xM$) & Dimensionless; kg COD\\
+$D(x),D(0),\Delta D$ & Donor deficit, reference deficit and increment & kg source COD\\
+$g,c,f$ & Methane generation fraction, capture fraction, delivered fraction ($gc$) & Dimensionless\\
+$k,H$ & Ideal methane conversion factor; methane LHV & Nm$^3$/kg methane-COD; kWh/Nm$^3$\\
+$\eta$ & Electrical conversion efficiency & Dimensionless\\
+$\Delta E,\Delta E_{\rm aux}$ & Incremental electricity; incremental auxiliary demand & kWh\\
+$e$ & Purchased-donor replacement multiplier & kg purchased COD/kg source COD\\
+$p_E,p_C$ & Marginal electricity and purchased-donor prices & Currency/kWh; currency/kg COD\\
+$\Delta K,\Delta V$ & Other incremental cost; incremental operating value & Currency\\
+$q,q^*$ & Normalized donor price; break-even price ratio & kWh/kg purchased COD\\
+$h$ & Other incremental cost normalized by $p_E$ & kWh-equivalent\\
+$f^*$ & Break-even delivered methane-COD fraction & Dimensionless\\
+$m_p,w$ & Dry product harvest; bulk CaF$_2$ mass fraction & kg; dimensionless\\
+$M_F,M_{\mathrm{CaF_2}}$ & Molar masses of fluorine and calcium fluoride & g/mol\\
+$m_{F,p},A_p$ & F in selected phase; current-feed-attributable product F & kg F\\
+$I_{\rm PV},I_{\rm ext}$ & Current PV and external constituent inputs & kg constituent\\
+$S_0,S_1$ & Opening and closing constituent inventory & kg constituent\\
+$O_p,O_{\rm other}$ & Selected product and other mutually exclusive outlets & kg constituent\\
+$W_d,A_{j,d}$ & Destination demand and accepted reuse & m$^3$ per functional unit\\
+$U_{j,\ell},s_{j,\ell}$ & Accepted product and displacement fraction & Product unit/FU; dimensionless\\
+$\Delta U_\ell$ & Incremental qualified displacement & Product unit/FU\\
+$J_{j,k},\Delta J_k$ & Gross impact and incremental net impact & Impact unit/FU\\
+$b_{\ell,k}$ & Avoided burden per displaced product unit & Impact unit/product unit\\
+$C_j$ & Discounted net present cost & Currency\\
+$K_{j,t},O_{j,t},R_{j,t}$ & Capital/replacement, other costs and verified revenues & Currency\\
+$V_{j,T}$ & Terminal value & Currency\\
+$d,t,T$ & Discount rate, period index and horizon & Fraction/period; periods\\\bottomrule
+\end{tabularx}}
+{\footnotesize\textit{Note.} FU = functional unit. Indices $i,j$ denote constituent and stream in load calculations; $j=0,1$ denotes reference and candidate in comparative assessment; $d$ denotes destination in water-service subscripts and discount rate in cost equations; $\ell$ denotes product/service and $k$ denotes impact category in assessment (distinct from methane conversion $k$). $\Delta$ indicates candidate minus reference. F, N, CaF$_2$, NH$_4$-N and NO$_3$-N denote fluoride, nitrogen, calcium fluoride, ammonium-N and nitrate-N on the specified mass basis.}
+
+\end{document}

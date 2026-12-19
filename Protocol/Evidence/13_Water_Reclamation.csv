@@ -1,0 +1,8 @@
+WATER RECLAMATION,,,,,,,,,
+R1 selected source observations; not exhaustive. See 33_Claim_Verification.,,,,,,,,,
+,,,,,,,,,
+Evidence ID,Source ID,Water matrix,Process,Feed quality,Accepted water,Recovery basis,Residuals,Original locator,Status
+WR001,SRC0029,High-fluoride wastewater,UF/RO,See original paper,Not demonstrated,85% UF; 70% RO stage,"Scaling, flux decline",PDF pp.6–9,Selected checks
+WR002,SRC0013,Actual PV,FBR–UF–RO,Actual Yancheng feed,Not confirmed,UF70%; RO40%; R2.6,Recycle boundary; purge unresolved,"PDF pp.2–3,5,10",Qualified
+WR003,SRC0005,PV modeled scenarios,Reclamation,Modeled inventory,Scenario only,38%/79% reduced water use,Indirect discharge reductions 40%/84%,"PDF pp.1,10,13",Modeled
+WR004,SRC0105,Synthetic PERC rinse,RO,pH 10.5,Not confirmed,80% experimental recovery,No visible scaling in test; matrix limitation,"PDF pp.1,4–11",Qualified

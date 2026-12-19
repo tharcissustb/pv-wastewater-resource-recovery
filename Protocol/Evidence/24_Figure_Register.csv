@@ -1,0 +1,9 @@
+FIGURE REGISTER,,,,,,
+Figure registry from compiled PDF and TeX; original graphics/scripts not supplied separately.,,,,,,
+,,,,,,
+Figure ID,PDF page,LaTeX label,Title / subject,Panel scope,Evidence basis,Reproducibility status
+FIG01,7,fig:loads,Manufacturing origins and nominal pollutant loads,a schematic; b–d numerical,Chen2022; caption citations,Phase 1 load seed; original script pending
+FIG02,12,fig:resource_mechanisms,Mechanisms and engineering conditions,a fluoride; b nitrogen; c carbon,Caption citations,Conceptual links pending
+FIG03,16,fig:integrated_reclamation,Conditional integration of water reclamation,a schematic; b concentration factors; c water balance,QIU2022131225; caption citations,Reconstruction pending
+FIG04,18,fig:carbon,Conditional carbon allocation,a electricity; b donor; c break-even; d value regions,Equations 2–4,Reconstruction pending
+FIG05,21,fig:gates,Integrated equivalent-service decision framework,Six gates,Tables 1–3; equations 1–5,Conceptual links pending

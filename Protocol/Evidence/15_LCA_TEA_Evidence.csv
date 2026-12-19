@@ -1,0 +1,7 @@
+LCA TEA EVIDENCE,,,,,,,,
+R1 selected source observations; not exhaustive. See 33_Claim_Verification.,,,,,,,,
+,,,,,,,,
+Evidence ID,Source ID,Functional unit,System boundary,Environmental endpoint,Cost endpoint,Assumptions,Original locator,Status
+LT001,SRC0004,1 kg F; 1 kg ammonia-N,Four routes; cost excludes construction,Route 4 overall preference with exceptions,Route 3 42.36 vs route 4 84.82 CNY,Study specific; no verified substitution,"PDF pp.3,9–11",Qualified
+LT002,SRC0032,Solids managed,Ten biosolids assessments,Comparative environmental grading,Commercial grading,Non-PV comparator,PDF pp.7–13,Qualified
+LT003,SRC0016,Study-specific reactor/process reference,Two-stage PN/A,No general LCA superiority,~30% OPEX reduction reported,Not transferable whole-train costs,"PDF pp.1,5,8",Qualified

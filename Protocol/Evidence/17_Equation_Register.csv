@@ -1,0 +1,9 @@
+EQUATION REGISTER,,,,,,
+"Numbered equations indexed; unnumbered balances, dimensional derivations and edge-case checks remain Phase 3.",,,,,,
+,,,,,,
+Equation ID,Number,Expression (plain text),Function,Section,Output unit,Status
+EQ001,1,L=Q*C/1000,Pollutant load,3.1.2,kg/day,Manuscript extracted
+EQ002,2,"D(x)=max(0,B-(1-x)M); delta D=D(x)-D(0)",Donor deficit,3.4.1,kg COD,Manuscript extracted
+EQ003,3,delta E=k*f*x*M*H*eta-delta Eaux,Incremental electricity,3.4.1,kWh,Manuscript extracted
+EQ004,4,delta V=pE*delta E-pC*e*delta D-delta K,Incremental operating value,3.4.1,currency,Manuscript extracted
+EQ005,5,"mF,p=mp*w*2MF/MCaF2",Fluoride contained in product,3.4.2,kg F,Manuscript extracted

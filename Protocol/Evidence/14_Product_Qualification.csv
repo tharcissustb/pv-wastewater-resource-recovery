@@ -1,0 +1,9 @@
+PRODUCT QUALIFICATION,,,,,,,,,
+R1 selected source observations; not exhaustive. See 33_Claim_Verification.,,,,,,,,,
+,,,,,,,,,
+Evidence ID,Source ID,Product,Harvest mass,Bulk purity,Provenance,Acceptance,Substitution,Original locator,Status
+PQ001,SRC0010,CaF2,Attributable mass unresolved,"Surface indicator >90%, not bulk",Seed inputs unresolved,Not established,Withhold,"PDF pp.6,8–10",Qualified
+PQ002,SRC0012,CaF2,Attributable mass unresolved,>85% CaF2; surface Si <2%,Seed/reagent input,Not established,Withhold,"PDF pp.4,10,13",Qualified
+PQ003,SRC0058,Cryolite,Not established,97.5% reported abstract,Commercial seed input,Not established,Withhold,Original abstract,Abstract only
+PQ004,SRC0059,Fluorapatite,Not established,Phase identification only,External input accounting open,Not established,Withhold,"PDF pp.2,6–7",Qualified
+PQ005,SRC0099,Na2SiF6,70.9–71.9% recovery reported,99.1–99.5% reported purity,Attribution open,Not established,Withhold,PDF pp.6–7,Qualified

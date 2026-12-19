@@ -1,0 +1,13 @@
+Parameter,Value,Unit,Evidence basis
+M,100,kg COD,Illustrative
+B,100,kg COD,Illustrative; N duty × donor coefficient
+x,1,fraction,Illustrative full diversion
+f,0.8,fraction,Illustrative delivered methane-COD fraction
+k,0.35,Nm³/kg COD,Stoichiometric rounded standard-state convention
+H,9.9722,kWh/Nm³,Scenario convention
+eta,0.35,fraction,Illustrative conversion efficiency
+AD auxiliary,15,kWh,Illustrative
+Reference auxiliary,5,kWh,Illustrative
+e,1,kg purchased/kg equivalent,Illustrative
+h,20,kWh-eq,Illustrative 4d; 4c uses zero
+q,0.8,kWh/kg purchased COD,Illustrative example

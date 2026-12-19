@@ -1,0 +1,9 @@
+Quantity,Value,Unit,Basis / locator
+Feed,100,m³,Illustrative feed
+UF recovery,0.85,fraction,"SRC0029; simulated semiconductor wastewater, Qiu PDF p.6 and p.9 Table 2 note c"
+RO recovery,0.7,fraction,"SRC0029; simulated semiconductor wastewater, Qiu PDF p.6 and p.9 Table 2 note d"
+UF permeate,85,m³,Derived
+UF reject,15,m³,Derived
+RO permeate,59.49999999999999,m³,Derived
+RO concentrate,25.500000000000007,m³,Derived
+Closure residual,0,m³,Must equal zero

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this companion, please cite the manuscript and identify the repository commit."
+title: "Sustainable water reuse and resource recovery from photovoltaic manufacturing wastewater: supplementary materials and reproducibility"
+type: software
+authors:
+  - family-names: Bizimana
+    given-names: Believe
+  - family-names: Wang
+    given-names: Saige
+  - family-names: Manirakiza
+    given-names: Norbert
+  - family-names: Ndayipfukamiye
+    given-names: Tharcisse
+repository-code: "https://github.com/tharcissustb/pv-wastewater-resource-recovery"
+version: "submission-candidate"

@@ -1,0 +1,14 @@
+Metric,Value,Meaning
+Cited sources,106,Permanent baseline identifiers
+Local PDF source matches,83,83 sources reopened
+Local PDF pages,1146,Page extraction; not all pages read critically
+Nonlocal online retrieval records,23,Varying access levels
+Total claim check records,73,Includes scope-only and unresolved checks; not all supported
+Sources with any check record,55,Includes scope-only checks
+Criterion records,954,All nine dimensions tracked
+Criterion records with selected findings,65,Partial findings; not full criterion certification
+Open criterion records,889,Navigation or unresolved applicability
+Candidate passages,486,Automated pointers only
+Citation occurrences triaged,490,Not individually certified
+Table rows audited,42,Baseline row inventory and selected evidence
+Supervisor comments closed,0,R1 comment 2 remains open

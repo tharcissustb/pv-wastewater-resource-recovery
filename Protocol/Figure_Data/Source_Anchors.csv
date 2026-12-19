@@ -1,0 +1,6 @@
+Source ID / basis,Key,Locator,URL / artifact,Verification boundary
+SRC0006,Chen2022,"Original publisher HTML Table 1, lines 112–117; printed p.169 in R1",https://gyscl.magtechjournal.com/CN/10.19965/j.cnki.iwt.2021-0493,All 12 central industrial descriptors independently reconfirmed against publisher table in R8; spreads not interpreted as SD
+SRC0029,QIU2022131225,"Original supplied PDF, p.6 (selected recoveries), p.9 Table 2 notes and Conclusions",https://doi.org/10.1016/j.jclepro.2022.131225,"Reconfirmed from original PDF: simulated semiconductor wastewater comparator; 85% UF and 70% RO stage recoveries; once-through 100 m³ basis illustrative, not accepted PV reuse."
+Class G,Concentration factor,S8; Figure 3b,PV_Supplement_R8.tex,Conservation under assumptions
+Class G,Carbon allocation,S9–S10; Figure 4,R7_package/generate_figures.py,"Illustrative inputs, not observations"
+Author synthesis,Conceptual mechanisms,"Figure captions; S4–S8, S12–S14",cas-manuscript_R8.tex,"Supporting references are candidate anchors, not independent validation"

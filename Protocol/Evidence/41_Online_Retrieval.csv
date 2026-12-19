@@ -1,0 +1,24 @@
+Source ID,Date,Access type,Original locator,URL,Outcome,Limitation
+SRC0001,2026-12-15,Official report,"Official report foreword, PDF p.3",https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Mar/IRENA_DAT_RE_Capacity_Statistics_2026.pdf,Supported,"Capacity additions, not wastewater generation"
+SRC0017,2026-12-15,Abstract,PubMed original abstract,https://pubmed.ncbi.nlm.nih.gov/42092718/,Correction required,Remove unverified feed numbers and exact pH; keep abstract endpoints explicitly qualified; scale unresolved.
+SRC0021,2026-12-15,Search record,Publisher search record,https://www.sciencedirect.com/science/article/pii/S2214714424003374,Scope only,Retain generic context provisionally; no empirical PV parameter credit.
+SRC0026,2026-12-15,Excerpt,Publisher abstract/search excerpt,https://www.sciencedirect.com/science/article/abs/pii/S0959652621025725,Scope only,Consolidation with Velasco possible for generic mechanism; not replacement of unique numbers.
+SRC0036,2026-12-15,Official scope,Official standard record,https://www.iso.org/standard/37456.html,Scope verified,Licensed clauses not inspected; no claim of formal conformity.
+SRC0037,2026-12-15,Official scope,Official standard record,https://www.iso.org/standard/38498.html,Scope verified,Licensed clauses not inspected; cite broad principles only.
+SRC0038,2026-12-15,Full-text HTML,Original full-text HTML; methods and scale,https://link.springer.com/article/10.1186/s41073-019-0064-8,Supported,No SANRA-derived primary-study score.
+SRC0040,2026-12-15,Original tables/abstract,Original publisher abstract and tables,https://gyscl.magtechjournal.com/CN/10.19965/j.cnki.iwt.2021-1192,Supported with qualification,No universal contemporary PV inventory.
+SRC0042,2026-12-15,Original table,Original publisher Table 1,https://gyscl.magtechjournal.com/CN/10.11894/iwt.2019-0009,Supported,"Design values, not paired operating observations."
+SRC0047,2026-12-15,Excerpt,Publisher abstract/search excerpt,https://www.tandfonline.com/doi/abs/10.1080/01496395.2018.1529794,Scope only,Do not infer quantitative inhibition; retain pending exact claim verification.
+SRC0054,2026-12-15,PDF located,"Journal PDF record, title",https://www.deswater.com/DWT_articles/vol_311_papers/311_2023_237.pdf,Scope verified,No numerical performance certified; full methods appraisal pending.
+SRC0055,2026-12-15,Abstract,Original abstract reproduced in EPA HERO,https://heronetnext.epa.gov/reference/12001991/,Supported at abstract level,Pretreated actual PV; scale unresolved; regeneration and mass balance not verified.
+SRC0058,2026-12-15,Abstract,PubMed original abstract,https://pubmed.ncbi.nlm.nih.gov/42579692/,Supported at abstract level,Seed and reagent attribution unresolved; not qualified current-feed product.
+SRC0064,2026-12-15,PDF located/abstract,Repository manuscript record/abstract,https://orbit.dtu.dk/files/159853084/N2O_Emissions_Biofilms_FINAL_8.10.2018.pdf,Supported at abstract level,No PV-specific emission factor.
+SRC0065,2026-12-15,Record,PubMed title/record,https://pubmed.ncbi.nlm.nih.gov/28067664/,Scope only,Retain pending detailed comparison; no PV-specific coefficient.
+SRC0070,2026-12-15,Abstract,PubMed original abstract; online 2026-09-20,https://pubmed.ncbi.nlm.nih.gov/42764025/,Supported at abstract level,Issue year 2027 versus online 2026 requires reconciliation; scale/quantitative performance not certified.
+SRC0082,2026-12-15,Abstract,PubMed original abstract,https://pubmed.ncbi.nlm.nih.gov/26287834/,Supported at abstract level,Scale unresolved; no PV methane or VFA evidence.
+SRC0087,2026-12-15,Abstract,PubMed original abstract,https://pubmed.ncbi.nlm.nih.gov/41633412/,Supported at abstract level,Methodology comparator; no PV yield.
+SRC0095,2026-12-15,Official scope,Official standard record,https://www.iso.org/standard/73239.html,Scope verified,No licensed numerical criteria or clauses verified; site requirements remain necessary.
+SRC0096,2026-12-15,Official scope,Official standard record,https://www.iso.org/standard/74377.html,Scope verified,No universal process-rinse quality specification.
+SRC0097,2026-12-15,Record,PubMed search record,https://pubmed.ncbi.nlm.nih.gov/31542619/,Scope only,No industrial PV recovery claim certified.
+SRC0101,2026-12-15,Excerpt,Publisher abstract/search excerpt,https://www.sciencedirect.com/science/article/abs/pii/S0301479720306526,Scope only,Comparator; not PV cost or emissions.
+SRC0104,2026-12-15,Search record,Publisher search record,https://www.sciencedirect.com/science/article/pii/S2950263226000980,Scope only,Full comparison not completed; avoid strong novelty claims.

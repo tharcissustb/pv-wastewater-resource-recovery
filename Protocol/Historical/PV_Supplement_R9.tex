@@ -1,0 +1,733 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=24mm]{geometry}
+\usepackage{booktabs,tabularx,array,amsmath,amssymb,url}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=3em
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\title{Supplementary Material: Scientific Evidence, Extended Engineering Methods, Quantitative Analyses and Reproducibility Protocols}
+\author{Believe Bizimana, Jianguo Ding, Feifei Shi, Adamu Gaston Philipo,\\ Miao Jiang, Lewis Nkenyereye and Huansheng Ning}
+\date{Working revision R9}
+\begin{document}
+\maketitle
+\noindent Supplement to \emph{Sustainable water reuse and resource recovery from photovoltaic manufacturing wastewater}. This working version contains Sections S1--S14. References are numbered independently. The cumulative evidence workbook and computational companion provide complementary machine-readable records; neither document availability nor computational reproducibility establishes industrial validation.
+
+\section{Extended review methodology and literature retrieval}
+\label{supp:retrieval}
+\subsection{Review design and eligibility}
+A critical narrative review was selected to integrate heterogeneous process-engineering evidence without pooling incompatible treatment endpoints. The primary domain is crystalline-silicon manufacturing wastewater, including wafering where it belongs to the facility boundary. Eligible sources address manufacturing streams, relevant treatment or resource-recovery mechanisms, water-quality obligations, or comparative environmental and economic methods. Studies outside this manufacturing boundary inform explicitly delimited mechanisms or methods; they do not establish direct PV performance. End-of-life module recycling and solar-powered municipal treatment are outside the primary domain.
+
+\subsection{Literature identification and retrospective reconciliation}
+The manuscript records a pre-existing bibliography and a targeted update on 17 November 2026 using web-indexed publisher records, PubMed, Chinese journal records, official documents and reference chaining. Search concepts combined photovoltaic or solar-cell manufacturing wastewater with fluoride recovery, crystallization, nitrogen removal, water reuse, polyethylene glycol, anaerobic digestion and carbon allocation. Subsequent targeted retrieval occurred during revision. Exact database-specific search strings and original screening counts are not available; no exhaustive search, PRISMA flow or systematic-review coverage is claimed. SANRA is used as guidance for narrative-review reporting and reasoning, not as a primary-study risk-of-bias instrument \cite{Baethge2019}.
+
+The retrospective R1 audit reconciled citation keys with the merged bibliography and the five supplied document archives. Source identity was assessed using DOI, title and other publication identifiers; ambiguous matches require original-record inspection. Copies of the same publication are not independent studies. Standalone figure files and browser-security HTML pages are not publications. A matched local PDF indicates availability only. Original publisher HTML, abstracts and official records are recorded according to the actual material accessible.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Frozen R1 audit baseline (not a completed appraisal).}
+\label{supp:baseline}
+\begin{tabularx}{\linewidth}{@{}Y r Y@{}}\toprule
+Metric & Count & Interpretation \\\midrule
+Cited source IDs & 106 & Baseline manuscript before R2 pruning \\
+Local PDF matches & 83 & Document access, not certification \\
+Local PDF pages & 1146 & Extracted pages, not all critically read \\
+Online retrieval records & 23 & Varying completeness \\
+Claim and scope checks & 73 & Includes unresolved and scope-only checks \\
+Sources with checks & 55 & Selected findings, not whole-source validation \\
+Criterion records & 954 & Nine dimensions per baseline source \\
+Criterion findings recorded & 65 & Partial observations \\
+Open criterion records & 889 & Applicability or evidence unresolved \\
+Candidate passages & 486 & Navigation pointers only \\
+Citation occurrences & 490 & Baseline map, not individually certified \\
+Table rows assessed or triaged & 42 & Includes open rows \\\bottomrule
+\end{tabularx}
+\end{table}
+
+The audit baseline in Table~\ref{supp:baseline} is the frozen R1 workbook, not a reconstruction of historical literature screening. Source IDs remain stable across manuscript revisions. Citation frequencies and locations must be regenerated for the final manuscript; an unused source can remain in the audit history without appearing in the final bibliography. The R1 source assessment and retrieval worksheets record access and provenance. Restricted claims must be narrowed, supported by appropriate alternative original evidence, or removed; lack of a local PDF alone is not a reason to exclude a scientifically relevant source.
+
+\section{Evidence classification and critical appraisal protocol}
+\label{supp:appraisal}
+\subsection{Classification unit and transferability}
+Evidence classification applies to a reported experiment, observation or assessment, not automatically to every result in a paper. A source containing both synthetic and actual wastewater experiments can contribute records of different classes. Assessment-function classification is separate from the origin of underlying primary data. Class G represents author calculations, not a primary study. U denotes unresolved provenance or scale and is not an eighth class or a quality grade.
+\begin{table}[htbp]
+\centering\small
+\caption{Evidence classification and allowable interpretation.}
+\begin{tabularx}{\linewidth}{@{}l Y Y@{}}\toprule
+Class & Definition & Interpretation boundary \\\midrule
+A & Actual PV wastewater, factory or pilot & Site- and operating-boundary-specific evidence \\
+B & Actual PV wastewater, laboratory & Direct matrix evidence, not industrial validation \\
+C & Synthetic PV wastewater & Mechanistic evidence conditional on matrix fidelity \\
+D & Semiconductor comparator & Transfer conditional on constituent and process compatibility \\
+E & Other wastewater comparators, including out-of-scope PV routes & Bounded mechanistic or methodological transfer \\
+F & Reviews, standards, policy and comparative assessments & Evidence function; retain underlying primary origin separately \\
+G & Author-derived calculations & Conditional results from stated inputs and assumptions \\
+U & Provenance or scale unresolved & Do not infer directness \\\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Nine appraisal dimensions}
+The following criterion-level protocol specifies what should be documented for each applicable record. It does not assign a composite quality score. A criterion may be not applicable only with a documented reason. Missing reporting must remain distinct from an experimentally demonstrated absence of an effect.
+\begin{table}[htbp]
+\centering\small
+\caption{Operational appraisal criteria and extraction questions.}
+\begin{tabularx}{\linewidth}{@{}l Y Y@{}}\toprule
+ID & Dimension & Question for evidence extraction \\\midrule
+AP01 & Wastewater provenance and composition & Is the manufacturing stage, actual/synthetic matrix, constituent basis and conditioning stated? \\
+AP02 & Scale and process boundary & Is raw throughput distinguished from recycle, reactor volume and whole-system capacity? \\
+AP03 & Conditions and duration & Are temperature, pH, loading, HRT, operating period and disturbances documented as relevant? \\
+AP04 & Analytical methods and controls & Are methods, comparison conditions, controls and measurement limitations described? \\
+AP05 & Endpoint and measurement basis & Are numerator, denominator, constituent species, units and period defined? \\
+AP06 & Water quality and destination & Is permeate quality assessed against an identified reuse service, not just rejection? \\
+AP07 & Product attribution and mass balance & Are bulk composition, external inputs, inventories, harvested mass and actual use distinguished? \\
+AP08 & Residual and environmental burdens & Are reagents, energy, emissions, concentrates and solid outlets accounted for as relevant? \\
+AP09 & Uncertainty and transferability & Are variability, assumptions, sensitivity and limitations on extrapolation explicit? \\\bottomrule
+\end{tabularx}
+\end{table}
+
+Each extracted observation records a permanent source ID, experimental matrix, numerical value and unit, denominator, operating conditions, source locator, interpretation, access level and associated manuscript claim. Verification outcomes distinguish supported claims, supported claims requiring qualification, correction required, unresolved evidence and justified non-applicability. Automated candidate passages are retrieval aids, not appraisal judgments. Full-text access does not imply that all criteria have been assessed. The R1 audit remains incomplete; the final retained claims and criterion-level decisions must be reconciled before submission.
+
+\subsection{Worked evidence records}
+Chen et al. \cite{Chen2022} report central flow and concentration descriptors for three industrial streams (Table 1, printed p. 169). Their products yield nominal loads, not a paired time series. The reported spreads cannot be assumed to be standard deviations. This record supports a load-based segregation argument, not a universal factory distribution.
+
+Hu et al. \cite{HU2024126879} report crystallization efficiency using the fluoride balance defined in their Eq.~(1). The reported 45--63\% should not be relabelled as independently measured current-feed harvested recovery. Fu et al. \cite{FU2025168353} distinguish raw wastewater flow of 5~m$^3$/h from internal reflux of 25~m$^3$/h (Table 2 and selected configuration). These examples illustrate why AP02, AP05 and AP07 must be examined separately.
+
+Qiu et al. \cite{QIU2022131225} select 85\% ultrafiltration recovery and 70\% reverse-osmosis recovery in their experimental deep-treatment configuration. The sequential calculation of 59.5\% is a derived once-through permeate fraction; it is not measured net facility reuse. Su et al. \cite{SU2025121157} compare resource recovery routes using pollutant-based functional units. Their distinct economic and environmental preferences support explicit comparison boundaries rather than a universal ranking.
+
+\section{Comparative positioning and scientific contributions}
+\label{supp:positioning}
+The review builds on, rather than replaces, existing treatment, process-design and sustainability research. Gao et al. \cite{GAO2024156523} already compare treatment routes for fluoride-, nitrate- and ammonia-rich PV wastewater and include practical cases. Brailovsky et al. \cite{BRAILOVSKY2024112536} integrate material-flow, cost and life-cycle assessment of modeled water strategies. Wang et al. \cite{WANG2025123858} investigate coupled fluoride recovery and membrane purification; Su et al. \cite{SU2025121157} compare environmental and economic outcomes of resource-oriented treatment. Clack et al. \cite{Clack2024} provide a comparative assessment approach for wastewater biosolids, and Golmohammadi et al. \cite{GOLMOHAMMADI2026110322} propose a multistage design framework that already considers technical, environmental and economic criteria. These contributions preclude novelty claims based merely on integration or multi-criteria assessment.
+\begin{table}[htbp]
+\centering\small
+\caption{Complementary research and bounded contributions of this review.}
+\begin{tabularx}{\linewidth}{@{}Y Y Y@{}}\toprule
+Prior research & Established scope & Focus of present synthesis \\\midrule
+Gao et al. \cite{GAO2024156523} & PV wastewater treatment comparisons and practical cases & C1: applicability by matrix, scale, duty and endpoint \\
+Brailovsky et al. \cite{BRAILOVSKY2024112536} & Modeled circular water strategies & C2--C3: accepted reuse and equivalent services \\
+Wang et al. \cite{WANG2025123858} & Coupled crystallization and membranes & C2: constituent attribution, residuals and qualified outputs \\
+Su et al. \cite{SU2025121157} & PV comparative LCA and costs & C3: explicit common manufacturing and water services \\
+Clack et al. \cite{Clack2024} & Biosolids comparative assessment & C3: bounded methodological transfer \\
+Golmohammadi et al. \cite{GOLMOHAMMADI2026110322} & Multistage design framework & C3: PV-specific screening with mandatory service and qualification conditions \\\bottomrule
+\end{tabularx}
+\end{table}
+
+The three contributions are linked: C1 establishes manufacturing-specific evidence applicability; C2 interprets resource competition and the distinction between removal, attribution and qualified substitution; C3 organizes these conditions through an equivalent-service decision framework. Illustrative mass and energy balances are supporting analyses within C2, not validated predictions. C3 applies established functional-unit and allocation principles \cite{ISO14040,iso14044} and does not introduce a new LCA method. The former four-contribution structure maps as follows: former C1 to new C1; former C2 to new C1 and C2; former C3 to new C2; former C4 to new C3. Preserve the earlier identifiers in historical records and use versioned mappings when updating the workbook.
+
+The positioning is deliberately bounded to the examined literature. It does not assert that no earlier work considered the same individual conditions. The distinction is the joint treatment of manufacturing-specific evidence, competing resource duties, constituent provenance, qualified substitution and equivalent services. Further source-level novelty verification remains necessary for restricted or incompletely assessed records.
+
+
+\section{Manufacturing wastewater characterization and pollutant-load analysis}
+\label{supp:loads}
+This section retains extended engineering context from the main-manuscript R2 working draft. Numerical examples are source-reported or explicitly derived; detailed legacy assertions beyond the selected R1 checks are retained provisionally and require claim-level verification before release; selected checks are documented in the frozen R1 workbook. Unresolved citations and unappraised criteria remain open. No new independent full-text appraisal is claimed by this redistribution.
+\subsection{Manufacturing origins and matrix compatibility}
+Crystalline-silicon PV manufacturing generates distinct wastewater matrices through wafer preparation, surface texturing, etching, chemical cleaning, deposition and associated rinsing operations. The composition depends on cell architecture, chemical recipes and the collection of spent baths, scrubber waters and rinses. Hydrofluoric and nitric acid-based operations can generate fluoride- and nitrate-containing streams, whereas alkaline processing, ammonia-containing deposition exhausts and their scrubbing systems produce different chemical duties \cite{GAO2024156523,SU2025121157,Chen2022}. Differences among passivated-emitter-and-rear-cell (PERC), tunnel-oxide-passivated-contact (TOPCon) and heterojunction (HJT) production preclude a universal wastewater inventory. Modeled circular water strategies for PERC manufacture illustrate the value of distinguishing process-water demand from the characteristics of individual wastewater outlets \cite{BRAILOVSKY2024112536}. main-manuscript Figure 1(a) summarizes selected manufacturing--wastewater associations and candidate management routes.
+
+Fluoride-rich streams require characterization beyond total concentration. Hu et al. reported influent fluoride of 800--3,000~mg~L$^{-1}$ at pH~2.23--3.20 in actual acidic PV wastewater, whereas Chen et al. documented a concentrated acidic stream with a central fluoride concentration of 6,000~mg~L$^{-1}$ and pH below~2 \cite{HU2024126879,Chen2022}. Fu et al. further examined actual pilot feed with fluoride of 450--2,500~mg~L$^{-1}$ and pH~2.1--9.4 \cite{FU2025168353}. Acidity affects the distribution of undissociated HF and free fluoride ions; fluorosilicate species and other complexes can further alter fluoride availability. Calcium fluoride precipitation and crystallization depend on free-ion activities rather than total analytical fluoride alone. Reaction pH, calcium availability and coexisting constituents can consequently affect reagent demand, mineral composition and residual fluoride \cite{YU2024155391,FU2025168353,CHONG2024}. Semiconductor wastewater studies additionally demonstrate interactions between silica particles and calcium fluoride solids, with implications for separation and downstream membranes \cite{QIU2022135562,QIU2022131225}. These mechanisms warrant evaluation in PV matrices rather than direct transfer of comparator-specific operating conditions.
+
+Nitrogen-rich streams must be differentiated by species. Nitric acid-based processing can produce nitrate-rich wastewater, as reported for black-silicon manufacture, while ammonia scrubbing associated with plasma-enhanced chemical vapor deposition (PECVD) can generate highly alkaline ammoniacal wastewater \cite{Wu2021,GU2026133708}. Gu et al. described a PECVD wastewater source-matrix range of 2,000--4,000~mg~ammonium-N~L$^{-1}$ at pH~12--14 (the reported pilot operating wastewater range was 2,000--3,000~mg~N~L$^{-1}$); Liu et al. described another highly ammoniacal, alkaline, low-COD wastewater in the accessible abstract \cite{GU2026133708,LIU2026134799}. At elevated pH, the equilibrium shifts towards un-ionized ammonia, with implications for volatilization, product recovery and biological inhibition; the actual free-ammonia concentration depends also on temperature, ionic composition and the conditioned reactor feed. Nitrate-rich wastewater instead requires an appropriate electron donor for denitrification. Total nitrogen (TN) therefore cannot independently determine aeration, alkalinity or organic-donor requirements \cite{Zhou2026,GU2026133708,Kinidi2018}.
+
+Organic and particulate wastewater inventories also depend on manufacturing history. Lai et al. reported COD of 2,000--3,100~mg~L$^{-1}$ in residual polyethylene glycol (PEG)-containing wastewater after upstream solids separation and PEG recycling \cite{LAI2017113}. The same study reported a separate operating-plant influent COD range of 1,064--13,130~mg~L$^{-1}$, highlighting variability rather than establishing methane potential \cite{LAI2017113}. Modern diamond-wire slicing generally uses water-based lubricants, changing the relevance of historical slurry-based organic wastewater while retaining silicon-containing kerf residues \cite{GE2026110209}. In a separate industrial case, Feng et al. reported design-influent COD values of 750, 850 and 1,500~mg~L$^{-1}$ for fluoride-containing, organic and particle-containing streams, respectively; the last stream also had a design suspended-solids concentration of 1,500~mg~L$^{-1}$  \cite{feng2020project}. These examples illustrate why total COD cannot be treated as an inventory of readily biodegradable or methane-generating substrate. Direct donor use, fermentation and anaerobic digestion require separate substrate-compatibility assessments \cite{WU2024105105,RamosSuarez2021,10.3389/fenrg.2020.00063}.
+
+Rinse waters may offer a larger hydraulic resource than concentrated process effluents, but low contamination cannot be assumed from stream origin alone. Conductivity, dissolved silica, residual chemicals and particles determine whether direct reuse, selective conditioning or advanced purification is appropriate \cite{BRAILOVSKY2024112536,WANG2025123858}. Production cycles also create temporal variation: Zhou et al. reported coefficients of variation of 41\% and 44\% for nitrate-N and ammonium-N, respectively, in actual PV treatment-plant influent \cite{Zhou2026}. Equalization and process control should therefore address variability in both hydraulic and constituent loading.
+
+main-manuscript Table 1 compares selected reported wastewater descriptors and design inputs. Their different sampling and reporting bases preclude pooling them into a universal PV wastewater concentration range.
+\subsection{Load reconstruction and data basis}
+Concentration characterizes wastewater strength, whereas the constituent mass load establishes the nominal material duty. For constituent $i$ in stream $j$,
+\begin{equation}
+ L_{i,j}=\frac{Q_j C_{i,j}}{1000},
+ \label{supp:load}
+\end{equation}
+where $L_{i,j}$ is in kg~d$^{-1}$, $Q_j$ is in m$^3$~d$^{-1}$ and $C_{i,j}$ is in mg~L$^{-1}$. Total incoming load is the sum across streams at the specified facility boundary. For variable wastewater, representative loads require time-matched flow and concentration data rather than products of independently averaged descriptors.
+
+Chen et al. reported central flow descriptors of 700, 900 and 3,000~m$^3$~d$^{-1}$ for concentrated alkaline, concentrated acidic and general industrial wastewater, respectively. Their corresponding fluoride concentrations were 45, 6,000 and 70~mg~L$^{-1}$; COD concentrations were 60, 50 and 40~mg~L$^{-1}$; and TN concentrations were 350, 1,300 and 200~mg~N~L$^{-1}$ \cite{Chen2022}. Eq.~\ref{supp:load} gives nominal combined loads of 5,641.5~kg~F~d$^{-1}$, 207~kg~COD~d$^{-1}$ and 2,015~kg~N~d$^{-1}$, excluding domestic wastewater (main-manuscript Figure 1(b,c)). The acidic stream contributes 95.7\% of fluoride and 58.1\% of TN while representing only 19.6\% of the industrial flow (main-manuscript Figure 1(d)).
+
+A conservative mixing calculation, assuming additive flows without reaction or constituent losses, gives a nominal fluoride concentration of approximately 1,226~mg~L$^{-1}$ if all three streams are combined. The concentrated acidic stream alone contains 6,000~mg~L$^{-1}$, whereas the combined remaining streams would contain approximately 65~mg~L$^{-1}$. Selective treatment could thus initially address most of the incoming fluoride in a smaller hydraulic stream, preserving its concentration advantage for mineral recovery. However, the remaining streams still carry 241.5~kg~F~d$^{-1}$ and require treatment according to their intended water service. Controlled acid--alkali blending may also reduce neutralization demand, but this requires titratable acidity and alkalinity, chemical compatibility and residual-inventory assessment rather than averaging pH \cite{feng2020project,YU2024155391}. The calculated load fractions describe incoming material distribution, not recovery efficiency, plant sizing or demonstrated cost savings.
+
+The nominal aggregate COD/TN ratio of 0.103~kg~COD~kg$^{-1}$~N further indicates limited total COD relative to TN in this facility. It is not a measured biodegradable-COD/nitrate-N ratio and cannot establish purchased-donor demand or methane yield. Resource-oriented characterization should therefore combine synchronized stream flow and composition measurements with fluoride speciation where relevant, nitrogen species, titratable acidity and alkalinity, conductivity, dissolved and suspended silicon, relevant metals and inhibitors, and total and soluble COD. Substrate-specific donor utilization and biochemical methane potential should be measured separately, with suitable controls \cite{WU2024105105,10.3389/fenrg.2020.00063,holliger2021towards}. This characterization supplies the input conditions for the treatment comparison in main-manuscript Section 3.2 and the conditional resource-allocation analysis in main-manuscript Section 3.4.
+\begin{table}[htbp]
+\centering\small
+\caption{Nominal loads reconstructed from Chen et al., Table 1 \cite{Chen2022}.}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Stream & Flow (m$^3$/d) & F (kg/d) & COD (kg/d) & TN (kg/d) \\\midrule
+Alkaline & 700 & 31.5 & 42 & 245 \\
+Acidic & 900 & 5400 & 45 & 1170 \\
+General & 3000 & 210 & 120 & 600 \\
+Total & 4600 & 5641.5 & 207 & 2015 \\\bottomrule
+\end{tabular}
+\end{table}
+Reported spreads are not assumed to be standard deviations; the data do not establish covariance between flow and concentration. The machine-readable R3 load table carries central descriptors and calculated loads separately. A prospective monitoring campaign should pair flow and concentration by sampling interval and calculate cumulative loads by integration rather than multiplying independent averages.
+\section{Fluoride separation, crystallization and mineral recovery}
+\label{supp:fluoride}
+\textit{Precipitation chemistry and reference treatment.}
+Calcium-based precipitation provides an established reference for concentrated fluoride-rich PV wastewater. Calcium hydroxide supplies calcium and neutralizing capacity, whereas calcium chloride permits calcium addition without equivalent alkalinity input. The ideal precipitation reaction is
+\[
+ \mathrm{Ca}^{2+}+2\mathrm{F}^{-}\rightarrow\mathrm{CaF}_2(s).
+\]
+The stoichiometric Ca/F molar ratio is 0.5, corresponding to 1.055~kg elemental Ca per kg F incorporated into CaF$_2$. This is a reaction requirement, not an external reagent dose: native calcium, reagent purity, acidity, competing phases and residual dissolved calcium affect chemical consumption. Precipitation is governed by the ion activity product relative to the solubility product, $S=a_{\mathrm{Ca}^{2+}}a_{\mathrm{F}^{-}}^2/K_{\mathrm{sp}}$, where $a$ denotes ion activity and $S>1$ denotes supersaturation. Low pH favors HF over free fluoride, while fluorosilicate complexes and ionic strength alter free-ion activities. Calcium addition and neutralization must therefore be evaluated jointly rather than inferred from total fluoride alone \cite{GAO2024156523,YU2024155391,FU2025168353,morita2018recovery}.
+
+Conventional precipitation with coagulation and clarification can remove large fluoride loads but produce fine, hydrated solids containing co-precipitates and entrained wastewater. Aluminium-based coagulants bind fluoride through species-dependent interactions; sulfate and other anions can alter these mechanisms \cite{WANG2020122987,WANG2021126768,CHONG2024}. Comparative studies on aluminium interference, silica separation and simultaneous fluoride--phosphate precipitation illustrate why the resulting solids cannot be assumed to be pure CaF$_2$ \cite{Jiang2019,QIU2022135562,HO2023139875}. Solid separation, dewatering, chemical consumption and residual fluoride therefore belong in the reference treatment inventory, even when conventional treatment is not designed to recover minerals.
+
+\textit{Selective crystallization and process control.}
+Seeded crystallization directs precipitation towards retained particles rather than dispersed fines. In fluidized-bed reactors (FBRs), supersaturation, seed composition, upflow velocity, hydraulic retention time (HRT) and solids residence time govern the balance among crystal growth, homogeneous nucleation, attrition and washout. Excessive local supersaturation can increase fines formation, whereas inadequate supersaturation limits growth. Comparative FBR studies in simulated semiconductor wastewater identified a Ca/F molar ratio of 0.55, pH~6 and HRT of 5~h as favorable in one configuration; a separate continuous investigation reported fluoride removal above 90\% and crystallization efficiency above 95\% at a Ca/F ratio of 0.6 during the first 40 days, followed by deterioration after approximately 50 days \cite{ijms25073960,ijms25094646}. These outcomes and the approximately 98\% removal and crystallization ratios reported by Lacson et al. for a 450~mg~L$^{-1}$ fluoride feed are configuration-specific, not transferable PV design parameters \cite{LACSON2021128917}.
+
+Actual PV pilot investigations provide stronger application-specific evidence. Hu et al. used CaF$_2$ seeds and a combined Ca(OH)$_2$--CaCl$_2$ dosage of 2,300--3,700~mg~L$^{-1}$ to treat influent containing 800--3,000~mg~F~L$^{-1}$ at pH~2.23--3.20. The reported effluent contained 20--30~mg~F~L$^{-1}$, with crystallization efficiency of 45--63\% (bed-effluent fluoride balance) and a surface-associated CaF$_2$ purity indicator above 90\%  \cite{HU2024126879}. Surface characterization does not establish representative bulk product purity. Yu et al. reported 99.00\% removal at pH~8 in synthetic-PV batch experiments, but a residual of 19.93~mg~L$^{-1}$ \cite{YU2024155391}. At 5~m$^3$/h raw feed and 25~m$^3$/h reflux, dynamic supersaturation control and co-dosing of NaOH and CaCl$_2$ in Fu et al.'s pilot achieved removal above 98\% and residual fluoride below 10~mg~L$^{-1}$ at a reported Ca/F molar ratio of 0.45--0.60 \cite{FU2025168353}. The ratio is a reported operating condition, not a replacement for a calcium mass balance. These results illustrate why percentage removal and absolute effluent concentration must be reported together; neither measures harvested fluoride directly.
+
+Wang et al. integrated fluidized-bed treatment, ultrafiltration (UF) and reverse osmosis (RO), reporting fluoride recovery of 99.7\% \cite{WANG2025123858}. Concentrate recycling can return dissolved fluoride for further crystallization, while UF captures particulate material and RO separates dissolved species. This system-level endpoint cannot be ranked against a standalone crystallizer's harvested fraction until recovery denominators, fines, seed inventories, concentrate accumulation and external outlets are reconciled. Water-reuse implications are examined in main-manuscript Section 3.3.
+
+\textit{Advanced separation and alternative products.}
+Electrocoagulation can generate aluminium-containing flocs in situ; synthetic PV and semiconductor studies demonstrate simultaneous removal of fluoride and co-contaminants, but electrode consumption, power and residual solids require accounting \cite{PALAHOUANE2023225,AOUDJ2017379}. Activated-alumina adsorption and electrodialysis have been investigated for fluoride and nitrate in synthetic PV matrices. Adsorption transfers fluoride into media or regenerant; electrodialysis transfers ionic species to a concentrate, with selectivity affected by competing ions and membrane operation \cite{BELKADA2023237,DJOUADIBELKADA2018108,BELKADA2024585}. In the restricted-access record for pretreated PV wastewater, a bifunctional adsorbent reportedly reduced fluoride from 2.93 to below 1.5~mg~L$^{-1}$ over approximately 250 bed volumes, illustrating a polishing rather than bulk recovery duty \cite{LIU2024153990}. Capacitive deionization and electro-driven fluorosilicate crystallization provide additional comparative mechanisms, but neither establishes full-scale PV feasibility \cite{WANG2024147986,QIU2025123725}.
+
+Seed-assisted electrocoagulation--crystallization can produce cryolite (Na$_3$AlF$_6$) in simulated PV wastewater, while microalgal--bacterial investigations have examined fluorapatite (Ca$_5$(PO$_4$)$_3$F) formation \cite{li2026electrocoagulation,LIAO2026174776}. Alternative products change reagent requirements, impurity constraints and market specifications. Research on actual fluoride-containing sludge from thin-film PV production also demonstrates stabilization and potential secondary utilization; this is comparative evidence for the crystalline-silicon scope of this review, not proof of saleable mineral recovery \cite{pr9101745}. Product-dependent environmental and economic rankings reported by Su et al. further indicate that maximizing removal alone is not a sufficient optimization objective \cite{SU2025121157}.
+
+Taken together, the evidence supports selective crystallization for investigation in concentrated compatible streams and additional separation where required by the water service. Mineral recovery must be quantified using attributable fluoride in harvested dry solids, bulk phase composition and a closed constituent balance; the corresponding product accounting is developed in main-manuscript Section 3.4.2. Neither precipitate formation, membrane rejection nor internal recirculation alone justifies a material substitution credit.
+\subsection{Endpoint reconciliation}
+Define aqueous removal as a flow-weighted constituent-load difference across a declared treatment boundary; a concentration reduction alone is inadequate when flows change. Crystallization efficiency retains the original study denominator, including Hu et al.'s bed-effluent balance. Harvested fluoride requires measured dry mass and representative bulk phase composition. Current-feed attribution additionally requires external inputs and opening/closing inventories. Fu et al.'s 30~m$^3$/h combined circulation is not raw throughput. Wang et al.'s integrated 99.7\% endpoint remains study-boundary-specific; neither its denominator nor facility-wide residual closure is established by the present selected checks. These distinctions govern the reporting protocol and subsequent product-balance analysis in S11.
+\section{Nitrogen transformation and nutrient recovery}
+\label{supp:nitrogen}
+\textit{Species-dependent treatment and stoichiometric requirements.}
+Nitrate-rich acidic streams and ammoniacal scrubber wastewater require different process configurations. Neutralization, nitrogen speciation and residual fluoride must be established before biological treatment or product recovery. In conditioned ammoniacal wastewater, the equilibrium between NH$_4^+$ and NH$_3$ depends on pH, temperature and ionic strength; elevated free ammonia (FA) can inhibit nitrifiers and anammox organisms, while free nitrous acid (FNA) becomes increasingly relevant as pH decreases in nitrite-bearing water. Consequently, the raw scrubber pH cannot be used as the biological reactor pH \cite{GAO2024156523,GU2026133708,LIU2026134799,w12010020,Kinidi2018}.
+
+Conventional nitrification oxidizes ammonium aerobically through nitrite to nitrate. Neglecting biomass synthesis, the overall reaction is
+\[
+\mathrm{NH_4^+}+2\mathrm{O_2}\rightarrow\mathrm{NO_3^-}+2\mathrm{H^+}+\mathrm{H_2O}.
+\]
+The theoretical oxygen and alkalinity requirements are approximately 4.57~kg~O$_2$ and 7.14~kg as CaCO$_3$ per kg ammonium-N oxidized, respectively; the latter is the nitrification demand before alkalinity recovery by downstream denitrification. Heterotrophic denitrification reduces nitrate through nitrite, nitric oxide and nitrous oxide to N$_2$. The electron-equivalent minimum COD demands for nitrate-N and nitrite-N reduction to N$_2$ are 2.86 and 1.71~kg~COD~kg$^{-1}$~N, respectively. Actual donor requirements depend on substrate utilization, biomass synthesis and competing electron acceptors \cite{GAO2024156523,WU2024105105,10.1039/d0ra00001a,w15193347}. The low aggregate COD/TN ratio in main-manuscript Section 3.1.2 motivates donor characterization but cannot determine the external dose. Incomplete conversion and N$_2$O emissions must also be considered \cite{Sabba2018}.
+
+\textit{Autotrophic and coupled denitrification.}
+Elemental sulfur can replace organic electron donation in nitrate-rich streams. A growth-free electron balance is
+\[
+5\mathrm{S^0}+6\mathrm{NO_3^-}+2\mathrm{H_2O}
+\rightarrow 3\mathrm{N_2}+5\mathrm{SO_4^{2-}}+4\mathrm{H^+}.
+\]
+Sulfur oxidation therefore introduces sulfate and acidity; filler composition, alkalinity, sulfur availability and hydraulic retention time (HRT) influence performance. Pyrite-based and mixed autotrophic--heterotrophic systems offer alternative electron-donor configurations, but require assessment of sulfur and iron transformations, residual solids and donor consumption \cite{tong2017comparison,LIU2021129828,Zhou2026}.
+
+In a 270-day pilot treating actual PV treatment-plant influent, Zhou et al. obtained mean nitrate-N removal of 88.2\% at 25.8--27.2~$^\circ$C and 1~h HRT. During colder operation (7.3--16.0~$^\circ$C), removal fell to 13.5--38.1\% at 0.5~h HRT and reached 64.1\% when HRT was extended to 1~h. Influent nitrate-N was mostly below 15~mg~L$^{-1}$; ammonium changed little. The mean sulfate generation was 7.23~mg per mg nitrate-N removed, exceeding the growth-free balance (5.72) but below the study's own theoretical reference (7.54) \cite{Zhou2026}. These observations support nitrate polishing under variable conditions, not direct treatment of concentrated nitric-acid waste or an independently identified temperature coefficient. The sulfate load may constrain downstream reclamation.
+
+Partial denitrification (PD) supplies nitrite from nitrate for anammox, provided ammonium is also available. Coupled sulfur denitrification--anammox has been investigated in fluorine-containing semiconductor wastewater, while controlled PD experiments revealed inhibition and adaptation under fluoride exposure \cite{LI2019235,10.1039/d0ra00001a,CAO2025123239}. Such evidence supports testing compatible mixed-nitrogen streams but does not establish a universal fluoride tolerance or defluoridation sequence.
+
+\textit{Partial nitritation/anammox and operational constraints.}
+PN/A oxidizes a fraction of ammonium to nitrite and uses the remaining ammonium with nitrite in an anoxic conversion producing predominantly N$_2$, together with nitrate and biomass. The conventional anammox stoichiometric coefficients are approximately 1.32~mol nitrite consumed and 0.26~mol nitrate produced per mol ammonium consumed \cite{10.1039/d0ra00001a,PARDE2024105812}. With an ideal ammonium-only feed, approximately 57\% of the ammonium is nitritated, giving a theoretical oxygen demand of 1.95~kg~O$_2$~kg$^{-1}$ influent N; this is not measured aeration electricity or complete TN removal. Biomass retention, dissolved oxygen (DO), FA, FNA, temperature and residual nitrate control determine sustained performance \cite{w12010020,PARDE2024105812}.
+
+Gu et al.'s 35~m$^3$ single-stage biofilm pilot operated for 175 days, with reported TN removal of 65--80\% and nitrogen removal rates (NRRs) of 0.25--0.40~kg~N~m$^{-3}$~d$^{-1}$. FA inhibited anammox activity in floc sludge, and aluminium accumulation in biofilms was associated with NRR below 0.20~kg~N~m$^{-3}$~d$^{-1}$ \cite{GU2026133708}. In the accessible abstract, Liu et al. reported nitrite accumulation of $93\pm1$\% over 140 days through DO control (0.2--0.5~mg~L$^{-1}$), HRT adjustment from 6 to 12~h and FA/FNA regulation; effluent nitrite-N/ammonium-N ratios of 1.13--1.32 supported subsequent anammox. This was partial nitrification, not TN removal \cite{LIU2026134799}. A two-stage pilot separated nitritation (35~m$^3$) from anammox (5.8~m$^3$), with anammox-reactor NRR of 0.70--1.20~kg~N~m$^{-3}$~d$^{-1}$ and reported reactor nitrogen removal above 80\% during more than 200 days of stable operation. The authors reported approximately 30\% lower operating costs than their conventional reference \cite{GU2026123868}. Neither reactor-specific NRR nor the cost estimate establishes whole-train superiority without matched volume, feed, polishing and cost boundaries. Recent biochar-assisted PN/A evidence also suggests that controlling coexisting silica, fluoride and aluminium can improve resilience, although material consumption and spent-solid fate require assessment \cite{GAI2027135869}.
+
+\textit{Nitrogen-product recovery and emerging pathways.}
+For concentrated ammoniacal streams, stripping or hydrophobic membrane contactors exploit NH$_3$ transfer followed by acid absorption, for example into ammonium sulfate or chloride. High source pH can favor volatilization, but capture efficiency, heat or aeration, acid demand, scaling and residual ammonia determine recovery feasibility\cite{Kinidi2018,Li2022,SERRATORO2022127273}. Ammonium adsorption and ion exchange can concentrate nitrogen into regenerant, while membrane and bipolar electrodialysis configurations can support separation and subsequent product formation \cite{HUANG2018174,YE2021129076,SAABAS2022120081}. Struvite formation requires available magnesium and phosphate; comparator studies do not establish their sufficiency or a qualified fertilizer in PV wastewater \cite{ULU2020101641,Lorick2020}. Su et al.'s PV sustainability comparison includes ammonium chloride production, motivating product-specific accounting rather than assuming recovery credits \cite{SU2025121157}.
+
+Electrocatalytic nitrate reduction to ammonia coupled with electrodialysis is an emerging recovery route; electricity, selectivity, competing reactions and captured product quality constrain transfer from other wastewater matrices \cite{Xiong2024,Guo2024}. An iron-anode microbial fuel cell treating actual PV wastewater achieved a maximum nitrate removal of 99.98\% in a 100~mL effective-volume reactor, declining to 48.22\% by the end of the experiment; iron passivation, cathode aging and auxiliary inputs limit interpretation of the reported electricity generation \cite{w15193347}. Algal--bacterial treatment of synthetic PV wastewater and recent PV fluorapatite biomineralization experiments offer further integration opportunities, but nitrogen disappearance does not establish harvested biomass nitrogen or a usable nitrogen product \cite{YAN2024106177,LIAO2026174776}.
+
+Overall, nitrate-rich and ammoniacal streams require species-compatible removal or recovery objectives. Alternative electron donors and PN/A can change the opportunity cost of organic carbon diversion, as examined in main-manuscript Section 3.4.1. Nitrogen recovery requires attributable nitrogen in a captured product, not merely conversion to N$_2$ or an intermediate species; residual-water quality, gaseous losses and the destination of separated nitrogen must remain explicit.
+\subsection{Comparative reporting basis}
+For every nitrogen route report influent and effluent species, matched flows, actual biological feed, reactor and system volumes, operating period and residuals. Record NRR against the volume actually used by the source. The PN/A studies cannot be ranked using reactor NRR alone; Zhou et al.'s dilute nitrate polishing duty is not an alternative to ammonium removal without a compatible conversion step. Report nitrogen captured in dry or solution products separately from nitrogen converted to N$_2$ and from unclosed gaseous losses.
+\section{Organic carbon characterization and biological valorization}
+\label{supp:carbon}
+\textit{Substrate availability and direct donor utilization.}
+Organic carbon valorization in PV manufacturing depends on the
+physical COD inventory, its biological accessibility and the
+availability of compatible treatment duties. Historical
+polyethylene glycol (PEG) and detergent-containing wafering
+wastewater differs from contemporary diamond-wire slicing
+streams and carbon-deficient cell-processing effluents
+(main-manuscript Section 3.1) 
+\cite{LAI2017113,GE2026110209,Chen2022,GAO2024156523}.
+Total and soluble COD distinguish operationally defined
+fractions but do not measure readily biodegradable COD;
+soluble polymers may remain poorly utilized. Substrate
+identity, molecular-weight distribution, solids content and
+inhibitors should be characterized alongside respirometric
+or anoxic donor-utilization tests. Carbon capture or
+concentration can improve substrate availability to a
+subsequent process, but does not itself establish
+biodegradability \cite{WU2024105105}.
+
+Direct heterotrophic denitrification uses compatible organic
+substrates as electron donors, with carbon oxidized to
+inorganic carbon and incorporated into biomass. The theoretical
+nitrate-N and nitrite-N reduction demands established in
+main-manuscript Section 3.2.2 are electron-equivalent minima,
+not substrate-specific dosing coefficients. Actual donor
+use requires anoxic nitrate/nitrite uptake measurements,
+COD closure and verification of residual COD and nitrogen.
+Where an internal substrate displaces an external donor,
+its use provides a treatment benefit rather than a harvested
+carbon product. Alternative sulfur-based or PN/A configurations
+can reduce the organic-donor duty, but introduce different
+chemical and operational requirements \cite{WU2024105105,Zhou2026,GU2026133708}.
+
+\textit{Acidogenic fermentation and intermediate recovery.}
+Fermentation can convert biodegradable substrates into
+volatile fatty acids (VFAs), alcohols, hydrogen and carbon
+dioxide through hydrolysis and acidogenesis. Acetate,
+propionate and butyrate distributions depend on substrate
+composition, pH, hydraulic and solids retention times,
+organic loading, temperature and microbial selection.
+Suppressing methanogenic consumption can retain VFAs;
+slightly acidic operation (e.g., pH 5--6 in selected
+non-PV systems) or shortened retention may favor acidogenesis,
+but neither is a validated PV operating window 
+\cite{RamosSuarez2021,WU2024105105}.
+Fermentate may supply nitrogen treatment or undergo further
+separation for chemical recovery or digestion. Internal donor
+use requires verified nitrate/nitrite reduction, whereas
+external VFA recovery requires concentration, composition,
+separation yield and product acceptance. Fermentation
+performance should be expressed as net VFA-COD produced per
+unit substrate COD fed, with incoming VFAs, residual COD,
+biomass and gaseous products accounted for. The reviewed
+comparative fermentation evidence does not establish a
+PV-specific VFA yield or demonstrate that fermentation
+improves the donor value of PEG-containing wastewater.
+
+\textit{Anaerobic digestion and industrial treatment evidence.}
+Anaerobic digestion (AD) couples hydrolysis, acidogenesis,
+acetogenesis and methanogenesis. Syntrophic oxidation of
+intermediates depends on hydrogen removal; acetoclastic
+and hydrogenotrophic methanogens form methane through the
+idealized reactions
+\[
+\mathrm{CH_3COO^-}+\mathrm{H^+}\rightarrow\mathrm{CH_4}+\mathrm{CO_2},
+\qquad
+\mathrm{CO_2}+4\mathrm{H_2}\rightarrow\mathrm{CH_4}+2\mathrm{H_2O}.
+\]
+Biomass retention in granular sludge or membrane-based
+reactors can decouple solids and hydraulic retention times,
+but organic loading, alkalinity, temperature, mass transfer
+and inhibitor accumulation constrain stable operation 
+\cite{HAGOS20171485,10.3389/fmicb.2022.1079136,su152015129}.
+
+Lai et al. examined a combined anaerobic--aerobic PV
+wastewater plant with a processing capacity of
+2,000~m$^3$~d$^{-1}$, a laboratory-derived HRT basis of 24--36~h (subsequently adjusted during plant operation)
+and pH~6.5--7.2. Actual influent COD ranged from
+1,064 to 13,130~mg~L$^{-1}$. During an early loading
+upset, effluent COD rose from 450 to 780~mg~L$^{-1}$
+and returned below 500~mg~L$^{-1}$ after approximately
+14 days following multiple operating adjustments 
+\cite{LAI2017113}.
+Later instability was attributed by the authors to changes in
+production chemistry, inadequate stream separation and fluoride
+exposure; effluent COD exceeded 500~mg~L$^{-1}$ on 82 days
+of a 136-day unstable period. In the final stable phase, COD
+removal was at least 80\%. The reported inoculum methane
+activity is not a PV-substrate yield; glucose supplementation
+was also described \cite{LAI2017113}.
+The restricted-access record for Zhu et al. reports average COD removal of 95\%
+in an aerobic PV wafer-wastewater bioaugmentation application
+at pH~7, a gas-to-water ratio of 28:1 and reflux ratio
+of 50\% \cite{Zhu2015}.
+Both studies demonstrate biological treatment, not a measured
+PV-attributable methane or VFA recovery rate. Acclimation,
+equalization and polishing remain relevant engineering duties.
+
+\textit{Inhibition, methane potential and attribution.}
+Free ammonia, salinity, chemical contaminants and excessive
+acidification can impair AD; ammonia toxicity depends on
+pH, temperature, ionic strength and microbial acclimation 
+\cite{JIANG2019100899,CAPSONTOJO2020109487,JHA2017954}.
+Nitrate and nitrite compete for reducing equivalents and
+can inhibit methanogenesis: non-PV batch assays reported
+at least 95\% inhibition during nitrogen-oxide reduction
+at tested additions as low as 7.6--10.2~mg nitrite-N~L$^{-1}$
+or 8.3--121~mg nitrate-N~L$^{-1}$, depending on substrate
+and inoculum \cite{Banihani2009}.
+Short-term fluoride bioassays reported 50\% metabolic
+inhibition of selected propionate- and butyrate-degrading organisms
+and acetate-utilizing methanogens at 18--43~mg~F~L$^{-1}$ 
+\cite{OchoaHerrera2009Fluoride}.
+Other tested microbial groups were substantially more
+tolerant, illustrating pathway-specific inhibition.
+This range overlaps residual fluoride concentrations in
+Hu et al.'s crystallization pilot (20--30~mg~L$^{-1}$),
+\cite{HU2024126879} motivating downstream compatibility
+assays rather than establishing a PV-specific toxicity
+threshold. Conditioning or source segregation must be
+assessed against the actual biological feed.
+
+Complete conversion of methane-equivalent COD gives
+approximately 0.35~Nm$^3$ CH$_4$ per kg COD, based on
+64~g O$_2$ per mol CH$_4$ and a dry gas reference of
+273.15~K and 101.325~kPa. This is a stoichiometric ceiling,
+not an empirical yield. Biochemical methane potential (BMP)
+tests require inoculum blanks, positive controls, replicates,
+gas normalization and substrate-specific validation 
+\cite{10.3389/fenrg.2020.00063,holliger2021towards,KOCH2017457}.
+The available abstract/record of a recent interlaboratory study reported initial relative
+reproducibility standard deviations of 21--33\% across
+four substrates in evaluation laboratories 
+\cite{HAFNER2026134136}.
+BMP cannot establish continuous loading limits, stability
+or collected gas yield. Co-digestion may improve nutrient
+balance or dilute inhibitors; matched mono-substrate and
+mixture controls are needed to estimate incremental yield,
+and non-additive interactions prevent automatic attribution
+of all extra methane to PV carbon \cite{Xie2018,HAGOS20171485}.
+
+\textit{Energy recovery and digestate qualification.}
+Continuous-operation assessment should reconcile influent
+COD with residual soluble and particulate COD, biomass,
+collected and dissolved methane, fugitive losses and other
+reduced products without double counting. Dissolved methane
+recovery by degassing may improve capture but requires
+energy and gas-management assessment 
+\cite{STAZI2021128359,velasco2018recovery}.
+Measured methane losses of 0.3--40.6\% of production across
+69 Danish biogas facilities illustrate why losses must be
+measured, not adopted as a PV emission factor 
+\cite{MICHAELFREDENSLUND2023321}.
+Gas composition, conditioning, heating, mixing and pumping
+must be included before assigning useful-energy benefits.
+Digestate retains nonvolatile constituents and may concentrate
+contaminants. Ammonia separation, struvite precipitation and
+membrane fractionation offer conditional nutrient-recovery
+routes, provided nutrient availability, external inputs,
+product composition and safe intended use are established 
+\cite{Lorick2020,YANG2022127957,ADAM20186723,BARAMPOUTI2020110379}.
+These non-PV findings do not establish a qualified PV-derived
+fertilizer.
+\subsection{Prospective experimental protocol}
+Characterize total and soluble COD, substrate identity, inhibitors and donor utilization in matched anoxic tests. For methane potential include inoculum blanks, positive controls, replicates and normalized gas volumes. Compare PV substrate, external co-substrate and mixtures on matched loading and controls; record nonadditive interactions rather than assigning all additional methane to PV carbon. Continuous trials should measure collected and dissolved methane, residual COD, biomass, gas losses and auxiliary energy. These are proposed measurements, not completed experiments. The mathematical allocation and sensitivity analyses are developed in S9--S10.
+\section{Water reclamation, membrane separation and residual management}
+\label{supp:water}
+\subsection{Destination-specific water service}
+\textit{Discharge versus reuse.}\par
+China's GB 30484--2013 provides a jurisdiction-specific example: Table~2 specifies solar-cell direct-discharge limits of 70~mg~L$^{-1}$ COD, 15~mg~N~L$^{-1}$ TN, 10~mg~N~L$^{-1}$ ammonia-N and 8~mg~F~L$^{-1}$ fluoride; the corresponding indirect-discharge limits are 150, 40, 30 and 8~mg~L$^{-1}$ on the same constituent bases. The special limit in Table~3 is 2~mg~F~L$^{-1}$, subject to the applicability provisions in Section~4.1.4 and the direct/indirect equivalence note. Section~4.1.5 specifies concentration normalization when discharge per unit product exceeds the benchmark. Table~2 also specifies benchmark discharge volumes of 2.5, 1.2 and 1.5~m$^3$~kW$^{-1}$ for combined crystalline-silicon wafer/cell, cell-only and wafer-only production, respectively \cite{GB30484_2013en}. These are regulatory discharge benchmarks, not water-consumption intensities or reuse specifications; compliance depends on permits, local requirements and benchmark discharge provisions. The residual fluoride of 20--30~mg~L$^{-1}$ reported by Hu et al. illustrates the potential need for polishing after bulk mineral recovery \cite{HU2024126879}.
+
+Reuse specifications depend on the receiving operation. For cooling-water makeup, hardness, alkalinity, conductivity, silica, corrosion and microbial control determine acceptable concentration cycles and blowdown. General washing additionally requires control of suspended matter and residual chemicals to avoid deposition or surface damage. Process-grade rinsing may require stringent control of ionic contamination, silica, particles, metals and organics; RO permeate alone does not establish process-grade or ultrapure-water quality. ISO~22449-1 and ISO~23044 provide guidance on cooling-water reuse and selection of industrial softening and desalination processes, respectively, rather than universal PV acceptance limits \cite{ISO22449_1_2020,ISO23044_2020}. Depending on the destination, further ion exchange, electrodeionization, organic removal or final filtration may be necessary. Quality monitoring, segregated storage and diversion of off-specification water are integral to reliable reuse.
+
+\textit{From reclaimed volume to freshwater displacement.}
+Membrane-stage recovery is the permeate/feed volume ratio, whereas facility reuse is the volume actually delivered to an accepted use. Freshwater withdrawal avoided is the difference between reference and candidate freshwater withdrawals for equivalent production and water services, including additional conditioning, cleaning and makeup water. Internally circulated volumes must not be counted repeatedly as freshwater savings. Brailovsky et al.'s modeled 5~GWp~yr$^{-1}$ PERC factory showed water-consumption reductions of 38\% and 79\%, and indirect-discharge reductions of 40\% and 84\%, for low-contamination wastewater reuse and minimal liquid discharge (MLD), respectively. The corresponding environmental single-score reductions were 0.4\% and 3.2\%, and cell-production cost reductions (excluding incoming wafers) were 0.5\% and 0.7\% \cite{BRAILOVSKY2024112536}. These scenario-specific results distinguish water, environmental and economic benefits; they are not measured facility outcomes or transferable recovery fractions. Transfer to other cell architectures requires an updated stream and water-demand inventory.
+\subsection{Membrane integration and residuals}
+\textit{Stream-compatible pretreatment and membrane selection.}
+Source segregation can preserve relatively clean rinses and concentrated recovery feeds (main-manuscript Section 3.1.2). Precipitation or crystallization followed by solids separation reduces scale-forming loads; biological treatment should address compatible nitrogen species and biodegradable organics before advanced polishing. Sulfur-based denitrification introduces sulfate, and PN/A can leave residual nitrate; fluoride and other inhibitors can constrain biological treatment \cite{Zhou2026,GU2026133708,OchoaHerrera2009Fluoride}. These interactions mean that indiscriminate mixing and a single universal treatment train are inappropriate.
+
+Ultrafiltration (UF) primarily retains particles, colloids and sufficiently large macromolecules; dissolved fluoride and salts generally require another separation mechanism. Nanofiltration (NF) combines size-dependent and electrostatic selectivity, while reverse osmosis (RO) uses a dense selective layer to separate water from dissolved constituents under applied pressure exceeding the effective osmotic-pressure difference. In an idealized RO transport description, water flux is proportional to $\Delta P-\Delta\pi$, where $\Delta P$ and $\Delta\pi$ are transmembrane hydraulic and osmotic-pressure differences. Fluoride and other solute rejection depend on speciation, membrane properties and feed chemistry. Electrodialysis (ED) instead transports ions through ion-exchange membranes under an electric field, leaving concentrate and diluate streams requiring qualification \cite{damtie2019removal,DJOUADIBELKADA2018108,BELKADA2024585,ISO23044_2020}.
+
+\textit{Fouling, scaling and integration evidence.}
+Calcium fluoride fines, silica deposition, organic adsorption and biofilm accumulation can reduce permeability and increase pressure or cleaning demand. Concentration polarization raises local solute activities and can promote scaling even when the bulk feed appears acceptable. Pretreatment should therefore be selected against the actual solids and dissolved-species inventory. Qiu et al. reported 99.9\% fluoride removal in a precipitation--crystallization--UF--RO investigation at a Ca/F molar ratio of 0.6, seed dosage of 3~g~L$^{-1}$, UF recovery of 85\% and RO recovery of 70\%. UF deposition was attributed to CaF$_2$ particles, and RO showed organic fouling at 50\% recovery and combined inorganic/organic fouling at 70--80\% recovery. The study reported removal of membrane deposits using water cleaning for UF and chemical cleaning for RO \cite{QIU2022131225}. Semiconductor comparator studies show that coagulation chemistry and in-situ crystal nucleation can alter particle interactions and fouling; Lv et al. reported a 104.87\% flux increase relative to conventional pretreatment for actual semiconductor wastewater \cite{QIU2022135562,QU2023147324,LV2024117831}. These comparator outcomes do not establish a universal PV flux, cleaning interval or acceptable recovery. Normalized permeate flux, transmembrane pressure, rejection, cleaning frequency and membrane life should be tracked during sustained operation. Specific electricity demand should be reported per unit of accepted water, with pretreatment, pumping, cleaning and residual handling within the declared boundary.
+
+For PV wastewater, Wang et al. coupled fluidized-bed crystallization with UF and RO and returned concentrated brine for further crystallization, reporting 99.7\% fluoride recovery  \cite{WANG2025123858}. The fluoride endpoint is not a water-recovery percentage, and the system boundary, recycle inventories, residual outlets and accepted reuse volumes require separate verification.
+
+\textit{Concentrate inventories and MLD/ZLD.}
+For a single non-reacting membrane stage at steady state, let $R_w=Q_p/Q_f$ and $r_i=1-C_{p,i}/C_{f,i}$ denote volumetric recovery and observed rejection. With no accumulation or other outlets, the concentrate concentration relative to feed is $(1-R_w(1-r_i))/(1-R_w)$. At complete rejection, 70\%, 85\% and 95\% recovery imply concentration factors of 3.33, 6.67 and 20, respectively. These are illustrative balances, not predicted concentrations or feasible operating setpoints. The reported UF/RO stage recoveries of 85\% and 70\% in Qiu et al. imply a nominal once-through sequential permeate fraction of 59.5\% if there are no additional water inputs, recycle or losses; this is not a measured net plant recovery \cite{QIU2022131225}.
+
+Selective recycle can return valuable ions to recovery units but cannot eliminate non-recovered solutes. Controlled purge, selective separation or verified solid recovery must close the inventory. A related UF--bipolar membrane ED study reported approximately 72\% sodium fluorosilicate recovery with 99.1\% purity while producing acid, base and freshwater; its reported closed-loop performance does not demonstrate PV-wide ZLD \cite{Qiu2022,QIU2025123725}. MLD reduces residual liquid volume; zero liquid discharge (ZLD) eliminates liquid waste discharge within a specified boundary, commonly combining membrane concentration with thermal evaporation and crystallization. Energy, chemical inputs, scaling, condensate quality and the fate of mixed salts remain decisive; exporting untreated concentrate does not demonstrate elimination of liquid waste \cite{TongElimelech2016,Finnerty2024,GULHAN2026109843,SU2025121157}. main-manuscript Figure 3 integrates these conditional routes and illustrates the water--solute balance. main-manuscript Table 3 specifies the evidence required for qualification of water and resource outputs. These criteria establish the comparison basis for main-manuscript Section 3.4, rather than assuming that maximal water recovery is the preferred operating objective.
+\subsection{Worked once-through water balance and experimental comparison}
+For 100~m$^3$ feed, UF permeate is 85~m$^3$ and reject 15~m$^3$. Applying 70\% RO recovery to UF permeate gives 59.5~m$^3$ RO permeate and 25.5~m$^3$ RO concentrate. The outlets sum to 100~m$^3$. No recycle, cleaning water or additional inputs are represented. Qiu et al. report RO flux declines of 7.51, 19.18 and 21.78\% at 50, 70 and 80\% recovery, respectively \cite{QIU2022131225}. In contrast, Wang et al. report selected UF/RO stage recoveries of 70/40\% in a recirculating experimental configuration \cite{WANG2025123858}. Do not multiply those stage fractions to infer net plant reuse in the recirculating system. The accompanying R3 engineering data distinguish reported values and calculated once-through outputs. Figure regeneration and independent computational tests are reserved for later revision stages.
+
+\section{Carbon-allocation model and analytical derivations}
+\label{supp:allocation}
+\textit{Conditional allocation and donor displacement.}
+Direct donor utilization, fermentation and anaerobic digestion (AD)
+compete for a finite organic inventory when their substrate
+requirements overlap (Supplementary Section S7) 
+\cite{WU2024105105,RamosSuarez2021}.
+Consider a homogeneous, transferable substrate pool of physical COD
+mass $M>0$ over a common accounting period, characterized as eligible
+for both donor use and AD. Let $x\in[0,1]$ be the fraction diverted to
+AD, $N_d$ the nitrate-N removal duty (kg N) and $r$ the operational
+source-COD requirement (kg source COD per kg nitrate-N). The
+source-equivalent donor duty is $B=rN_d$; its deficit and incremental
+increase relative to donor priority are
+\begin{equation}
+\begin{aligned}
+ D(x)&=\max\{0,B-(1-x)M\},\\
+ \Delta D&=D(x)-D(0).
+\end{aligned}
+\label{supp:eq:donor}
+\end{equation}
+The theoretical electron-equivalent minimum for nitrate reduction to
+N$_2$ is 2.86~kg COD per kg nitrate-N; operational $r$ depends on
+substrate utilization, biomass synthesis and competing electron
+acceptors (Supplementary Section S6). Equation~\ref{supp:eq:donor}
+assumes fixed removal duty and donor effectiveness, no return of
+usable COD from AD, and sufficient purchased donor to cover the
+remaining deficit. It does not apply directly to heterogeneous or
+sequentially utilized substrates without additional balances.
+
+The incremental deficit can equivalently be written as
+$\Delta D=\min\{xM,\max[0,B-(1-x)M]\}$.
+Thus $0\leq\Delta D\leq xM$, and the largest fraction divertible
+without increasing donor demand is $\max(0,1-B/M)$, not necessarily
+the optimal allocation. When $B\geq M$, every diverted unit creates
+an equal source-COD deficit, irrespective of the initial deficit.
+The low nominal COD/TN ratio in Supplementary Section S4
+motivates this assessment but neither total COD nor TN measures the
+model inputs. Historical PEG-wastewater treatment likewise does not
+establish a dual-eligible carbon pool or methane yield 
+ \cite{Chen2022,LAI2017113}.
+Sulfur-based denitrification and partial nitritation/anammox (PN/A)
+can alter the organic-donor duty, subject to nitrogen speciation,
+residual nitrogen and sulfate, inhibition and water quality 
+\cite{Zhou2026,GU2026133708,GU2026123868}.
+Different donor duties are sensitivity cases, not equivalent
+representations of those processes or evidence of their relative costs.
+
+\textit{Methane and electricity accounting.}
+Let $g$ be the fraction of diverted COD converted to methane-COD
+and $c$ the fraction of that methane delivered to electricity
+conversion after collection and gas-management losses. Then $f=gc$
+is the delivered methane-COD fraction, with $0\leq g,c,f\leq1$.
+The ideal conversion factor $k=0.35$~Nm$^3$~kg$^{-1}$ methane-COD
+uses dry methane at 273.15~K and 101.325~kPa. With methane lower
+heating value $H$ (kWh~Nm$^{-3}$ on the same basis), electrical
+conversion efficiency $\eta$, and auxiliary electricity difference
+$\Delta E_{\rm aux}(x)=E_{\rm aux}(x)-E_{\rm aux}(0)$, the
+incremental electricity relative to donor priority is
+\begin{equation}
+ \Delta E(x)=kfxMH\eta-\Delta E_{\rm aux}(x).
+ \label{supp:eq:energy}
+\end{equation}
+The reference has no electricity generation from this pool. Net AD
+module electricity is gross generation minus its own auxiliary use;
+incremental electricity additionally credits avoided reference
+auxiliaries. Changes in aeration, pumping, heating and other duties
+must be inventoried without double counting. Auxiliary demand and
+$f$ need not scale linearly with $x$; at $x=0$, the comparison must
+return $\Delta E=0$. COD removal and batch biochemical methane
+potential cannot establish continuous delivered methane 
+\cite{10.3389/fenrg.2020.00063,holliger2021towards,HAFNER2026134136}.
+
+\textit{Incremental operating value and decision thresholds.}
+Let $e>0$ denote kg purchased COD required per kg source-equivalent
+deficit, determined by relative donor effectiveness; $p_C\geq0$ is
+price per kg purchased COD and $p_E>0$ the marginal electricity value
+per kWh. For a constant common marginal electricity valuation, the
+incremental operating value is
+\begin{equation}
+ \Delta V=p_E\Delta E-p_Ce\Delta D-\Delta K,
+ \label{supp:eq:value}
+\end{equation}
+where $\Delta K$ denotes other incremental operating costs over the
+same period, excluding electricity and purchased donor already
+accounted for. Define $q=p_C/p_E$ (kWh per kg purchased COD),
+$h=\Delta K/p_E$ (kWh-equivalent), and $A=kxMH\eta$ (kWh).
+For $e\Delta D>0$, the break-even ratio is
+$q^*=(\Delta E-h)/(e\Delta D)$; positive operating value requires
+$q<q^*$. A nonpositive numerator precludes positive value for
+nonnegative donor prices. If $\Delta D=0$, compare $\Delta E$ with
+$h$ directly; the ratio is undefined. For $A>0$, the minimum
+break-even methane fraction is
+$f^*=(\Delta E_{\rm aux}+qe\Delta D+h)/A$; a threshold above unity
+is infeasible, while a nonpositive threshold imposes no positive
+minimum fraction. These are operating-value screens, not full
+techno-economic assessments or optimization of $x$.
+
+
+\subsection{Algebraic checks and domain restrictions}
+Put $z=xM$ and $L=M-B$. If $B<M$, the baseline deficit is zero and $\Delta D=\max(0,z-L)$. If $B\geq M$, subtracting the baseline deficit gives $\Delta D=z$. Hence $\Delta D=\min\{z,\max(0,B-M+z)\}$, which establishes the stated bounds without assuming linear electricity generation. At $M=0$ there is no diversion mass, and the threshold $1-B/M$ is undefined; the donor-deficit expression itself remains well defined. At $x=0$, all incremental auxiliary and other operating costs must be zero by construction. The price threshold is a signed algebraic root, not necessarily an admissible nonnegative price. At $q=q^*$ value is zero; strict preference requires $q<q^*$. A zero methane-fraction threshold implies indifference at $f=0$, not strictly positive value. If $A=0$, compare $-\Delta E_{\rm aux}-qe\Delta D-h$ directly. A negative auxiliary difference is possible if reference consumption is avoided; its magnitude must be inventoried. The factor $0.35$ follows approximately from 22.414~L mol$^{-1}$ ideal gas volume divided by 64~g oxygen-equivalent COD per mol methane. The selected heating value and electrical efficiency are scenario inputs, not PV measurements.
+
+\section{Sensitivity analysis and additional quantitative results}
+\label{supp:sensitivity}
+\textit{Illustrative scenario and sensitivity.}
+An illustrative scenario assumes $M=100$~kg COD, $N_d=25$~kg N,
+$r=4$, $x=1$, $f=0.8$, $H=9.9722$~kWh~Nm$^{-3}$, $\eta=0.35$ and
+$e=1$. With 15 and 5~kWh of auxiliaries for full diversion and donor
+priority, respectively, 28~Nm$^3$ of delivered methane yields
+97.73~kWh gross and 82.73~kWh net AD-module electricity;
+incremental electricity is 87.73~kWh. Additional purchased donor
+is 100~kg COD, giving $q^*=0.877$~kWh~kg$^{-1}$ purchased COD
+for $h=0$ (main-manuscript Figure 4a,c). At $B=50$~kg COD, half the
+inventory can be diverted without additional donor demand; at full
+diversion the additional requirement is 50~kg and the threshold
+rises to 1.755 under unchanged energy assumptions (main-manuscript Figure 4b).
+Increasing $e$ to 1.5 at the baseline duty reduces $q^*$ to 0.585;
+reducing $f$ to 0.4 instead reduces it to 0.389. A hypothetical
+other-cost burden $h=20$~kWh-equivalent reduces the baseline
+threshold to 0.677; main-manuscript Figure 4d maps positive and negative
+operating-value regions for this burden. At $q=0.8$ and $h=20$,
+the baseline duty would require $f\geq0.9005$ for nonnegative value,
+above the assumed 0.8. All parameter sweeps are illustrative and
+hold the stated full-diversion conditions fixed; panel b isolates
+donor demand rather than assuming partial-diversion energy scaling.
+
+This analysis establishes conditional opportunity costs, not an
+empirical PV energy yield or an environmental preference. Changes in
+nitrogen-treatment reference, residual-water quality, methane losses,
+nitrous oxide emissions, other energy and chemical inputs, and capital
+costs can alter the comparison
+\cite{STAZI2021128359,MICHAELFREDENSLUND2023321,Sabba2018,Clack2024,HARCLERODE2020110720,SU2025121157}.
+Useful heat and separated products require independent qualification;
+fermentation and AD benefits must not be counted twice for the same
+COD. main-manuscript equivalent-service assessment establishes the common
+manufacturing and water-service boundary for the complete assessment.
+
+
+\subsection{Computational reconstruction and sensitivity domains}
+The R4 Python package uses deterministic grids: $x=0,0.01,\ldots,1$ for $B=0,50,100,150$~kg COD; $f=0.20,0.21,\ldots,1$ and $e=0.50,0.51,\ldots,1.50$ at full diversion for the price threshold; $B/M=0,0.01,\ldots,1.50$ and $q=0,0.01,\ldots,2$ for the normalized value at $h=20$. Grid spacing is newly selected for reproducibility, not recovered from original plotting code. No distribution or confidence interval is implied. Partial-diversion donor curves do not specify auxiliary energy or methane conversion as functions of $x$. Seven automated test methods check reference consistency, donor bounds, numerical baselines, threshold roots, fluoride balance, water/load conservation and invalid inputs. Executable verification does not validate field performance.
+
+\section{Recovered-product attribution and qualification}
+\label{supp:product}
+For dry harvest $m_p$ and representative bulk CaF$_2$ mass fraction $w$, the selected phase contains
+\begin{equation}m_{F,p}=m_pw\frac{2M_F}{M_{\mathrm{CaF_2}}}.\label{supp:eq:fluoride}\end{equation}
+Using $M_F=18.998403163$ and $M_{Ca}=40.078$~g mol$^{-1}$ gives 0.4866717974~kg F per kg CaF$_2$. This excludes fluoride in other phases. Surface elemental composition does not establish bulk mineral purity. Seed material, reagents and inventory changes must be reconciled \cite{HU2024126879,FU2025168353,WANG2025123858}.
+For mutually exclusive external outlets, conservation gives $I_{\rm PV}+I_{\rm ext}+S_0=O_p+O_{\rm other}+S_1$. Let $A_p$ denote current-feed PV mass in the selected phase. Since the contribution from external inputs and opening inventory is between zero and $I_{\rm ext}+S_0$, and $A_p\leq I_{\rm PV}$ and $A_p\leq O_p$, it follows that
+\begin{equation}\max(0,O_p-I_{\rm ext}-S_0)\leq A_p\leq\min(O_p,I_{\rm PV}).\label{supp:eq:bounds}\end{equation}
+These are conservative feasible bounds absent source-resolved information, not statistical intervals. They require a closed, nonnegative balance; a negative inferred other outlet invalidates the assumed inventory. For zero current feed the recovery fraction is undefined, even if a product is harvested. Recycle is internal and must not be double counted.
+\subsection{Worked example and qualification}
+Assume 180~kg dry harvest at 90\% bulk CaF$_2$, 100~kg current-feed F, 10~kg external F, and 5~kg opening and closing F inventory. The selected phase contains 78.840831~kg F and the current-feed attributable range is 63.840831--78.840831~kg F. Other external outlets total 31.159169~kg F. With an illustrative intermediate liquid of 2.5~kg F, bulk other outlets are 28.659169~kg F; subsequent polishing separates 1.7~kg F, leaving 0.8~kg F in final liquid. The total is 115~kg F including closing inventory. These are constructed balances, not empirical recovery observations. No credit is assigned without product acceptance and demonstrated functionally equivalent displacement. For accepted equivalent output $U_j$ and demonstrated displacement fraction $s_j$, incremental substitution is $s_1U_1-s_0U_0$; this is not identical to native constituent recovery. Separate the material provenance, product qualification, and comparative credit decisions.
+
+\section{Equivalent-service environmental and economic assessment}
+\label{supp:equivalent}
+
+\textit{Functional unit and reference configuration.}
+Comparisons per cubic metre of treated wastewater can obscure
+variations in contaminant loading, manufacturing yield and water
+quality. A proposed functional unit is the management of wastewater
+associated with 1~MWp of specification-compliant crystalline-silicon
+manufacturing output (at a declared manufacturing stage), meeting
+common discharge obligations and supplying equivalent destination-specific
+water services. The facility, cell technology, production yield,
+location and accounting period must be specified. A wafer-only facility
+requires a documented conversion to equivalent cell output or a
+stage-specific physical functional unit with matched wafer quality.
+If accepted reuse volumes differ, include supplementary freshwater or alternative supply
+at the required quality, together with any additional conditioning.
+Report absolute withdrawals and residual loads alongside production-normalized
+and volumetric indicators. The reference incorporates feasible prevention,
+segregation, optimized treatment and existing qualified recovery, rather
+than untreated discharge. This proposed comparison draws on established
+functional-unit and system-boundary principles, not a new life-cycle
+assessment (LCA) method 
+\cite{ISO14040,iso14044,Clack2024,YILMAZ2024357,BRAILOVSKY2024112536}.
+
+\subsection{Attribution and common services}
+Use the constituent balance and bounds in Section~\ref{supp:product}. Accepted output is not necessarily displaced conventional supply. For destination $d$, let demand $W_d$ and accepted reuse $A_{j,d}$ be measured in equivalent water-service units. Supplementary supply is $W_d-A_{j,d}$ for $0\leq A_{j,d}\leq W_d$; rejected or surplus water remains in the residual inventory. Additional conditioning and delivery must be included. This calculation is an accounting identity, not proof of water acceptance.
+
+\textit{Environmental and economic comparison.}
+Paired inventories should include direct plant operation, upstream
+water, electricity, heat, chemicals and replacement materials, and
+downstream product conditioning, transport and residual management.
+Report climate change, water consumption and scarcity, eutrophication,
+and other relevant toxicity and resource indicators separately.
+Methane slip, dissolved methane, N$_2$O and concentrate disposal may
+counterbalance electricity or water savings 
+\cite{STAZI2021128359,MICHAELFREDENSLUND2023321,Sabba2018,Finnerty2024,TongElimelech2016}.
+Avoid allocation where feasible through subdivision or system expansion;
+if substitution is modeled, use functionally matched displaced supply
+and avoid simultaneous allocation and credit for the same function 
+\cite{iso14044,Clack2024,HARCLERODE2020110720}.
+For impact category $k$,
+if $J_{j,k}$ denotes gross life-cycle burdens per functional unit and
+$b_{\ell,k}$ the avoided burden per unit of matched product $\ell$, a
+substitution-based comparison takes the form
+\[
+ \Delta J_k=J_{1,k}-J_{0,k}-\sum_\ell b_{\ell,k}\Delta U_\ell,
+\]
+where $\Delta U_\ell=s_{1,\ell}U_{1,\ell}-s_{0,\ell}U_{0,\ell}$
+is the incremental displaced quantity; negative $\Delta J_k$ favors
+recovery for that category. This
+form assumes a common displaced supply; configuration-specific supply
+requires separate credits. Avoided freshwater or electricity already
+reflected in gross inventories must not be credited again.
+Su et al. reported an
+environmental preference for cryolite--ammonium chloride recovery
+but an economic preference for fluorspar--ammonium chloride under
+their PV scenarios. Brailovsky et al.'s modeled water savings likewise
+exceeded the relative changes in aggregate environmental scores 
+\cite{SU2025121157,BRAILOVSKY2024112536}.
+
+Economic assessment extends Eq.~\ref{supp:eq:value} beyond operating
+value to discounted life-cycle costs. Include capital, replacements,
+maintenance, downtime, residual disposal and decommissioning, with
+consistent price year, discount rate, service life and terminal value.
+Count verified product revenues or avoided purchases once and
+normalize discounted costs to equivalent production and services
+under a common time horizon. For example, a net present cost is
+\[
+ C_j=K_{j,0}+\sum_{t=1}^{T}\frac{K_{j,t}+O_{j,t}-R_{j,t}}{(1+d)^t}
+       -\frac{V_{j,T}}{(1+d)^T},
+\]
+where $K$ denotes investment and replacement expenditure, $O$ other
+costs, $R$ verified revenues, $d$ the discount rate, $T$ the horizon
+and $V$ terminal residual value. Compare $C_1-C_0$ for matched output
+profiles (negative difference favors recovery on cost alone);
+decommissioning is included in costs \cite{Tian2020,HARCLERODE2020110720,Clack2024}.
+
+\textit{Uncertainty and decision robustness.}
+Separate measurement uncertainty (flow, bulk purity and gas capture),
+parameter uncertainty (donor efficiency, prices and emission factors),
+structural uncertainty (allocation and substitution rules) and scenario
+uncertainty (technology, water service and electricity supply). Test
+plausible coupled scenarios, including zero unverified product credit,
+alternative reference configurations and adverse residual-management
+conditions. Report rank reversals and break-even thresholds rather
+than unsupported probability distributions \cite{YILMAZ2024357,Tian2020,SU2025121157}. The proposed accounting criteria guide the framework in Section~\ref{supp:decision}; neither a complete original LCA nor
+a facility-specific techno-economic assessment is performed here.
+
+
+\section{Decision framework, worked archetypes and prospective evaluation}
+\label{supp:decision}
+\subsection{Operational screening protocol}
+The unit of screening is a specified configuration, accounting period and service boundary. A gate may contain several independent requirements. Mandatory requirements must be satisfied or have a documented, defensible non-applicability rationale. Unmet mandatory requirements exclude the configuration as specified; unresolved mandatory requirements prevent admission to comparative selection. An optional benefit is eligible for accounting only when its required evidence is satisfied. Withheld credits do not eliminate physical burdens or mandatory outlet requirements. A retained investigation candidate is not an admitted configuration or a selected investment. G6 requires common services and an explicit comparison; a favorable operating-value screen alone cannot establish a life-cycle preference. No weighted score is used to compensate for mandatory failures.
+\begin{table}[htbp]\centering\small
+\caption{Required gate records and prospective verification.}
+\begin{tabularx}{\linewidth}{@{}lYY@{}}\toprule
+Gate & Evidence required & Action if unresolved \\\midrule
+G1 & Stream provenance, synchronized flow and chemistry, usable substrate & Measure and bound variability \\
+G2 & Common output, destination demand, applicable outlet and safety obligations & Define reference and services \\
+G3 & Matrix compatibility, operating envelope, residual treatment & Controlled pilot and safety review \\
+G4 & Closed balances, donor and reagent replacement, protected treatment duty & Reconcile inputs and alternative allocations \\
+G5 & Mandatory water and residual compliance; separate optional product identity, attribution and acceptance & Verify outlet or redesign; withhold unsupported credits \\
+G6 & Comparable inventories, costs and category-specific impacts & Compare zero-credit and adverse scenarios \\\bottomrule\end{tabularx}\end{table}
+\subsection{Worked fluoride-rich archetype}
+Assume 100~m$^3$/d at 1,000~mg F/L (Class G), giving 100~kg F/d and a current-feed theoretical pure CaF$_2$ ceiling of about 205.5~kg/d. The pilot residual reported by Hu et al. motivates the constructed 25~mg/L intermediate \cite{HU2024126879}; it does not predict the scenario outcome. At unchanged flow the intermediate contains 2.5~kg F/d. The selected 8~mg/L illustrative criterion is conditional on the applicable discharge provision \cite{GB30484_2013en}; final liquid contains at most 0.8~kg F/d and polishing must separate at least 1.7~kg F/d. At the constructed endpoint the full balance in S11 closes 115~kg F including opening and closing inventory. No mineral substitution is demonstrated. Exclude bulk-only treatment as specified, retain polishing for investigation and withhold the optional mineral credit. Verify actual flow, fluoride speciation, competing solids, polishing capacity, product bulk composition, external seed inventory and authorized residual destinations before admission.
+\subsection{Worked nitrate-rich archetype}
+Assume 100~kg dual-eligible COD and 25~kg nitrate-N duty at $r=4$; the reference deficit is zero. Full diversion adds 100~kg purchased COD at $e=1$. At $f=0.8$, $q=0.8$ and incremental auxiliary demand of 10~kWh, the normalized value is 7.72756 without other incremental costs and $-12.27244$ with $h=20$. At $B=50$ in a separate duty scenario, value is 27.72756 at otherwise unchanged assumptions. Compare within each duty, not across unequal services. The lower duty is not an empirical prediction for sulfur treatment. PN/A alone does not meet the stated nitrate-only duty; nitrate-specific sulfur treatment warrants investigation with sulfate and alkalinity obligations \cite{Zhou2026,GU2026133708,GU2026123868}. Retain donor priority as reference candidate, leave AD diversion unresolved, and withhold methane or nutrient substitution credits absent verified output and displacement. Historical COD treatment cannot establish attributable methane \cite{LAI2017113,10.3389/fenrg.2020.00063}.
+\subsection{Executable logic and prospective evaluation}
+The companion code evaluates explicit gate records, rejects missing gates and duplicate requirement identifiers, and requires a reason for non-applicability. It returns excluded, unresolved or admissible-for-comparison, not an optimal technology. Optional claims are reported separately. An operating screen is separately labeled favorable, unfavorable or indifferent, using a declared numerical tolerance. Test mandatory failure dominance, unresolved evidence, optional credit withholding, and justified non-applicability. Scenario statuses are author-assigned illustrations, not automated inference from literature. Future validation should prospectively compare screening decisions against site measurements, independent engineering reviews and observed long-term performance, tracking false admission, false exclusion and unresolved cases; no such validation has been performed. Changes in feed, service, treatment or allocation require rechecking affected gates and dependencies.
+
+\section{Minimum reporting requirements and reproducibility specification}
+\label{supp:reporting}
+\subsection{Evidence and reporting contract}
+The reporting contract below operationalizes the stakeholder implications and gate requirements in the main manuscript. It is an author-derived proposal, not a validated reporting standard or regulatory requirement. Each record must identify its configuration, accounting period, system boundary, unit, source and verification state. Report absolute quantities alongside production-normalized quantities using the same period and functional unit. A missing measurement is not a zero; an unsupported optional credit is withheld while its associated physical flows remain in the inventory.
+\begin{table}[htbp]\centering\small
+\caption{Minimum reporting fields for gate-level verification.}
+\label{supp:tab:reporting}
+\begin{tabularx}{\linewidth}{@{}lYY@{}}\toprule
+Gate & Minimum record & Verification and interpretation \\\midrule
+G1 & Manufacturing stage, stream, synchronized flow and composition, nitrogen species, accessible COD, variability & Identify source versus conditioned feed; distinguish design descriptors from measured time series. \\
+G2 & Production output and specification, water demand by destination, applicable outlet and safety obligations, reference configuration & Match production and water services; record supplemental supply and permit applicability. \\
+G3 & Treatment train, volume, raw and recycled flow, loading, duration, reagents and disturbances & Preserve scale and denominators; monitor compatibility, reliability and actual outlet quality. \\
+G4 & Constituent inputs, external donor and seed, stock changes, products and residuals, gross and auxiliary energy & Close balances; distinguish competing duties and net incremental quantities. \\
+G5 & Water acceptance, representative product bulk composition, impurities, attribution, actual use, residual destinations & Check mandatory obligations separately from optional displacement; withhold unsupported credits. \\
+G6 & Common functional unit, gross impacts, matched displacement, costs, price year, horizon and uncertainty & Avoid double counting; report category-specific impacts and cost separately, including zero-credit scenarios. \\\bottomrule\end{tabularx}\end{table}
+
+\subsection{Artifact map and provenance}
+The supplementary workbook retains stable source, evidence, parameter and audit identifiers, with original locators and verification statuses. Historical R1 citation locations and counts must be regenerated for the final revised manuscript rather than silently overwritten. Preserve the historical contribution mapping (S3). Distinguish reported data, derived results, assumptions and unresolved records; automated retrieval or structural checks do not establish scientific validity.
+\begin{table}[htbp]\centering\small
+\caption{Computational artifact map at the R9 working stage.}
+\begin{tabularx}{\linewidth}{@{}lYY@{}}\toprule
+Sections & Artifact & Function \\\midrule
+S1--S3 & Supplementary Material A and R8 reference crosswalk & Claim locators, appraisal and contribution mapping; incomplete appraisal remains open. \\
+S4, S8 & \texttt{data/R3\_engineering\_data.csv}; \texttt{src/models.py} & Reported descriptors, nominal loads and sequential water balances. \\
+S9--S11 & \texttt{src/models.py}; \texttt{reproduce.py}; \texttt{results/} & Donor, energy, value, fluoride attribution and reconstructed sensitivity grids. \\
+S12--S13 & \texttt{src/decision\_gates.py}; \texttt{src/archetypes.py} & Service accounting and author-assigned scenario screening. \\
+S9--S13 & \texttt{tests/} & Mathematical limits, conservation, comparison identities and gate rules. \\
+S4, S8--S10 & Supplementary Material B; \texttt{generate\_figures.py} & Figure-panel provenance, numerical coordinates and plotted scenarios. \\
+S14 & \texttt{docs/R6-reporting-protocol.md} & Reporting, release controls and reproducibility instructions. \\\bottomrule\end{tabularx}\end{table}
+The private development repository is \url{https://github.com/tharcissustb/pv-wastewater-resource-recovery}. The downloadable companion is a cumulative working snapshot; repository and local artifacts must be synchronized and a release identifier recorded before publication. Publisher PDFs and restricted documents are not redistribution artifacts. Source locators and bibliographic identifiers support inspection subject to access rights.
+
+\subsection{Execution and acceptance checks}
+From the companion root, use Python 3 (standard library only for the current numerical implementation):
+\begin{verbatim}
+python -m unittest discover -s tests -v
+python reproduce.py
+\end{verbatim}
+Record the interpreter version, commit identifier, input hashes, test output and generated file hashes for the final release. Check donor displacement bounds, reference increments, energy accounting, price roots, constituent closure, water conservation, mandatory failure dominance, and withholding of optional credits. Compare generated baseline and archetype results against S9--S13 before rendering figures. Verify plotting inputs, labels, units and publication-size legibility separately. Passing computational tests confirms implemented identities and selected numerical expectations; it does not validate assumed parameters, source interpretation, industrial performance or the decision framework prospectively.
+
+\subsection{Stakeholder evaluation and release conditions}
+Future evaluation should establish whether independent users can locate the evidence for each mandatory requirement, reproduce the calculated indicators and identify withheld credits consistently. Manufacturers and engineers should test the feasibility of measurement and monitoring; regulators, investors and public-interest stakeholders could assess whether the reporting fields support their respective decisions. Record disagreement and missing evidence explicitly rather than aggregating gate status into a compensatory score. No stakeholder evaluation has been conducted. Before release, reconcile the retained manuscript claims and table cells, complete or appropriately qualify open appraisal items, synchronize the manuscript, supplement, workbook and code, and obtain author approval for licensing and public access. Preserve the distinction between computational reproduction and empirical validation.
+
+\paragraph{R7 literature coverage update.} Jiang et al.\ \cite{Jiang2026ProductFluorine} explicitly consider feed-derived fluorine recovery, product specifications and incremental environmental and economic assessment. This overlapping review narrows the originality claim: the present synthesis applies these concerns jointly to PV fluoride, nitrogen, organic carbon and water services. The accessible publisher abstract and introduction support this positioning; full-text appraisal remains open. Restoration of citations from earlier versions does not establish complete source verification.
+
+\paragraph{R8 figure-data companion.} Supplementary Material B records the exact numerical samples reconstructed from the R7 plotting script, together with source keys, units, equations, input provenance and diagram-level rationale. The central wastewater descriptors and selected membrane-stage recoveries are literature-reported inputs retained from R1; the plotted loads, concentration factors and sequential balances are derived. Carbon sensitivity surfaces are constructed Class G scenarios, not measurements or confidence intervals. Conceptual arrows and gate rules are author synthesis, not experimentally validated process trains. The workbook does not close outstanding independent source appraisal.
+
+\paragraph{R8 literature update.} The accessible records of Xu et al.\ \cite{Xu2026FBRPV}, Liu et al.\ \cite{LIU2026135455,Liu2026DefluoridationReview}, Ward et al.\ \cite{WARD201857} and Tarpeh et al.\ \cite{tarpeh2018electrochemical} add bounded evidence for crystallization, adsorption, selection criteria and nitrogen capture. These targeted checks do not replace full-study appraisal. 
+
+\bibliographystyle{elsarticle-num}
+\bibliography{references_PV_R9}
+\end{document}

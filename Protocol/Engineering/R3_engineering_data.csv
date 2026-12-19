@@ -1,0 +1,34 @@
+bibtex_key,boundary,parameter,value,unit,data_basis,locator,limitation
+Chen2022,alkaline,flow,700,m3/d,reported central descriptor,Table 1; printed p.169,Not paired time series
+Chen2022,alkaline,F,45,mg/L,reported central descriptor,Table 1; printed p.169,Not paired time series
+Chen2022,alkaline,COD,60,mg/L,reported central descriptor,Table 1; printed p.169,Not paired time series
+Chen2022,alkaline,TN,350,mg N/L,reported central descriptor,Table 1; printed p.169,Not paired time series
+Chen2022,alkaline,F load,31.5,kg/d,derived,Q*C/1000,Nominal load; no uncertainty propagation
+Chen2022,alkaline,COD load,42.0,kg/d,derived,Q*C/1000,Nominal load; no uncertainty propagation
+Chen2022,alkaline,TN load,245.0,kg/d,derived,Q*C/1000,Nominal load; no uncertainty propagation
+Chen2022,acidic,flow,900,m3/d,reported central descriptor,Table 1; printed p.169,Not paired time series
+Chen2022,acidic,F,6000,mg/L,reported central descriptor,Table 1; printed p.169,Not paired time series
+Chen2022,acidic,COD,50,mg/L,reported central descriptor,Table 1; printed p.169,Not paired time series
+Chen2022,acidic,TN,1300,mg N/L,reported central descriptor,Table 1; printed p.169,Not paired time series
+Chen2022,acidic,F load,5400.0,kg/d,derived,Q*C/1000,Nominal load; no uncertainty propagation
+Chen2022,acidic,COD load,45.0,kg/d,derived,Q*C/1000,Nominal load; no uncertainty propagation
+Chen2022,acidic,TN load,1170.0,kg/d,derived,Q*C/1000,Nominal load; no uncertainty propagation
+Chen2022,general,flow,3000,m3/d,reported central descriptor,Table 1; printed p.169,Not paired time series
+Chen2022,general,F,70,mg/L,reported central descriptor,Table 1; printed p.169,Not paired time series
+Chen2022,general,COD,40,mg/L,reported central descriptor,Table 1; printed p.169,Not paired time series
+Chen2022,general,TN,200,mg N/L,reported central descriptor,Table 1; printed p.169,Not paired time series
+Chen2022,general,F load,210.0,kg/d,derived,Q*C/1000,Nominal load; no uncertainty propagation
+Chen2022,general,COD load,120.0,kg/d,derived,Q*C/1000,Nominal load; no uncertainty propagation
+Chen2022,general,TN load,600.0,kg/d,derived,Q*C/1000,Nominal load; no uncertainty propagation
+QIU2022131225,experimental configuration,UF recovery,85,%,reported; selected R1 check,PDF pp.6–7; R1B,Not net facility reuse
+QIU2022131225,experimental configuration,RO recovery,70,%,reported; selected R1 check,PDF pp.6–7; R1B,Not net facility reuse
+QIU2022131225,experimental configuration,RO flux decline at 50% recovery,7.51,%,reported; selected R1 check,PDF pp.6–7; R1B,Not net facility reuse
+QIU2022131225,experimental configuration,RO flux decline at 70% recovery,19.18,%,reported; selected R1 check,PDF pp.6–7; R1B,Not net facility reuse
+QIU2022131225,experimental configuration,RO flux decline at 80% recovery,21.78,%,reported; selected R1 check,PDF pp.6–7; R1B,Not net facility reuse
+QIU2022131225,illustrative once-through,feed,100,m3,assumed,100 m3 feed; UF .85; RO .70,"No recycle, additions or losses"
+QIU2022131225,illustrative once-through,UF permeate,85,m3,derived,100 m3 feed; UF .85; RO .70,"No recycle, additions or losses"
+QIU2022131225,illustrative once-through,UF reject,15,m3,derived,100 m3 feed; UF .85; RO .70,"No recycle, additions or losses"
+QIU2022131225,illustrative once-through,RO permeate,59.5,m3,derived,100 m3 feed; UF .85; RO .70,"No recycle, additions or losses"
+QIU2022131225,illustrative once-through,RO concentrate,25.5,m3,derived,100 m3 feed; UF .85; RO .70,"No recycle, additions or losses"
+WANG2025123858,recirculating experimental configuration,UF recovery,70,%,reported; selected R1 check,R1 consolidated claim audit,Do not infer facility reuse by multiplying stage fractions
+WANG2025123858,recirculating experimental configuration,RO recovery,40,%,reported; selected R1 check,R1 consolidated claim audit,Do not infer facility reuse by multiplying stage fractions
